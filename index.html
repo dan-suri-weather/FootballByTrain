@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Football by train from Shrewsbury</title>
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--ink:#14212e;--mut:#5a6977;--line:#d9e0e6;--head:#12324a;--acc:#0b6e4f;--acc2:#b4530a;--warn:#fff4dc;--warnink:#6b4700}
+@media(prefers-color-scheme:dark){:root{--bg:#10171e;--card:#19232d;--ink:#e8eef3;--mut:#9fb0bf;--line:#2d3a47;--head:#0c2536;--acc:#4cc79c;--acc2:#f0a05a;--warn:#3a2f16;--warnink:#f3d694}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Segoe UI",system-ui,sans-serif}
+header{background:var(--head);color:#fff;padding:20px 16px 18px}
+.w{max-width:860px;margin:0 auto}
+h1{font-size:1.5rem;margin:0 0 14px;line-height:1.2}
+.ctl{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:end}
+.ctl label,.ctl fieldset{border:0;padding:0;margin:0;font-size:.85rem;color:#cfdde8}
+.ctl legend{padding:0}
+input[type=date],select{display:block;margin-top:4px;font:inherit;font-size:1rem;padding:8px 10px;border-radius:6px;border:1px solid #fff;background:#fff;color:#14212e;height:42px;color-scheme:light}
+button{font:inherit;font-weight:700;height:42px;padding:0 28px;border:0;border-radius:6px;background:#ffd24a;color:#14212e;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+button:focus-visible{outline:3px solid #3b8fd0;outline-offset:2px}
+main{padding:16px}
+.note{background:var(--warn);color:var(--warnink);padding:10px 14px;border-radius:6px;margin:0 0 12px;font-size:.93rem}
+#sum{margin:4px 0 14px}
+h2{font-size:1.12rem;margin:22px 0 8px}
+h2 span{font-weight:400;color:var(--mut)}
+.m{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:8px}
+.m summary{display:grid;grid-template-columns:74px 1fr auto;gap:12px;padding:12px 14px;cursor:pointer;list-style:none;align-items:center}
+.m summary::-webkit-details-marker{display:none}
+summary:focus-visible,a:focus-visible{outline:3px solid #3b8fd0;outline-offset:2px;border-radius:6px}
+.t{font-size:1.5rem;font-weight:700;color:var(--acc);line-height:1;font-variant-numeric:tabular-nums}
+.far .t{color:var(--acc2)}
+.t.h{font-size:1.15rem}
+.t small{display:block;font-size:.74rem;font-weight:400;color:var(--mut);margin-top:3px}
+.g{font-weight:600}
+.s{color:var(--mut);font-size:.9rem}
+.ko{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.ko small{display:block;font-weight:400;color:var(--mut);font-size:.8rem}
+.d{border-top:1px solid var(--line);padding:12px 14px 14px;font-size:.94rem}
+.d p{margin:0 0 8px}
+table{border-collapse:collapse;margin:4px 0 10px;width:100%;max-width:520px}
+th,td{text-align:left;padding:4px 10px 4px 0;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:400;color:var(--mut);font-size:.83rem}
+tr.pick td{font-weight:700}
+a{color:inherit}
+.links a{display:inline-block;margin:4px 16px 0 0;color:var(--acc);font-weight:600}
+footer{color:var(--mut);font-size:.83rem;padding:10px 16px 40px}
+footer p{margin:0 0 8px}
+@media(max-width:520px){.m summary{grid-template-columns:62px 1fr;gap:4px 10px}.ko{grid-column:2;text-align:left}.ko small{display:inline;margin-left:8px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>Football by train from Shrewsbury</h1>
+<form class="ctl" id="form">
+<label>Date<input type="date" id="date"></label>
+<label>Kick-off<select id="ko"><option value="std">3pm, plus 2pm and 2:30pm in Wales</option><option value="15:00">3pm only</option><option value="any">Any time</option></select></label>
+<label>Train time<select id="lim"><option value="120">Up to 120 minutes</option><option value="90" selected>Up to 90 minutes</option><option value="60">Up to 60 minutes</option></select></label>
+<label>Sort by<select id="sort"><option value="time">Shortest journey</option><option value="tier">Highest league</option></select></label>
+<button id="go" type="submit">Go</button>
+</form></div></header>
+<main><div class="w">
+<div id="notes"></div>
+<div id="sum" role="status"></div>
+<div id="list"></div>
+</div></main>
+<footer><div class="w">
+<p>The minutes shown are the fastest usual Saturday journey from Shrewsbury, including changes. Open a game to see the trains for your date. Times do not include getting from the station to the ground.</p>
+<p>Covers the English pyramid down to level 7, plus Cymru Premier. League games only, no cups or play-offs. Always check the club website and National Rail before you travel.</p>
+<p>Fixtures: ESPN, LiveScore. Train times: <a href="https://transitous.org/sources/">Transitous and its sources</a>. Ground locations: Wikipedia, <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>. <span id="built"></span> <a href="https://github.com/dan-suri-weather/FootballByTrain">Source code and contact</a>.</p>
+</div></footer>
+<script>
+let D=null,DAYS=[],cur=null;
+const $=id=>document.getElementById(id),mins=t=>+t.slice(0,2)*60+ +t.slice(3);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nice=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const live={};
+const tierText=t=>t==='W1'?'Wales tier 1':'tier '+t;
+const tierRank=t=>t==='W1'?5.5:t;
+// default view: 3pm everywhere, plus 2pm and 2:30pm in Wales
+const usual=f=>f.ko==='15:00'||D.tiers[f.league]==='W1'&&(f.ko==='14:00'||f.ko==='14:30');
+// time to allow between station and ground: walk up to 2 miles, otherwise taxi or bus
+const toGround=mi=>mi<=2?Math.round(mi*20):25;
+
+function station(name,miles,day,ko){
+  if(name==='Shrewsbury')return{name,miles,fast:0,out:[],ret:[],sample:null};
+  const deadline=mins(ko)-10-toGround(miles);
+  const calc=d=>{const v=D.trains[d]&&D.trains[d][name];if(!v)return null;
+    const o=v.o.filter(x=>mins(x[1])<=deadline);return o.length?{d,fast:Math.min(...o.map(x=>x[2])),o,r:v.r}:null};
+  let opts;
+  if(D.trains[day]&&D.trains[day][name]){const e=calc(day);opts=e?[e]:[]}
+  else opts=DAYS.map(calc).filter(Boolean).sort((a,b)=>a.fast-b.fast||b.o.length-a.o.length);
+  if(!opts.length)return null;
+  const b=opts[0],hi=opts[opts.length-1].fast;
+  return{name,miles,fast:b.fast,out:b.o,ret:b.r,sample:b.d,worst:hi-b.fast>10?hi:null};
+}
+function best(home,day,ko){
+  const g=D.grounds[home];let r=null;
+  for(const[n,mi]of Object.entries(g.stations)){const s=station(n,mi,day,ko);
+    if(s&&s.fast<=120&&(!r||s.fast+mi*20<r.fast+r.miles*20))r=s}
+  return r;
+}
+function fixtures(day){
+  const L=live[day]||{};
+  const base=D.fixtures.filter(f=>f[1]===day&&!L[f[0]]);
+  return base.concat(...Object.values(L)).map(f=>({league:f[0],ko:f[2],home:f[3],away:f[4],off:f[5]}));
+}
+async function refresh(day){
+  if(live[day]||day<new Date().toISOString().slice(0,10))return;
+  live[day]={};
+  await Promise.all(Object.entries(D.espn).map(async([slug,league])=>{try{
+    const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${day.replace(/-/g,'')}`);
+    if(!r.ok)return;const j=await r.json();
+    if(!Array.isArray(j.events))return;
+    const rows=[];
+    for(const e of j.events){const c=e.competitions[0].competitors,h=c.find(x=>x.homeAway==='home').team.displayName,a=c.find(x=>x.homeAway==='away').team.displayName;
+      if(!D.grounds[h])continue;
+      const t=new Date(e.date),p=o=>t.toLocaleString('en-GB',{timeZone:'Europe/London',...o});
+      const ld=t.toLocaleDateString('en-CA',{timeZone:'Europe/London'});
+      if(ld!==day)continue;
+      const st=e.status&&e.status.type&&e.status.type.name||'';
+      rows.push([league,day,p({hour:'2-digit',minute:'2-digit',hour12:false}),h,a,/POSTPONED|CANCEL/.test(st)]);}
+    live[day][league]=rows;
+  }catch(e){}}));
+}
+// ---- trains for the chosen date, fetched when a game is opened (Transitous, non-commercial, open source) ----
+const LDN=(d,o)=>d.toLocaleString('en-GB',{timeZone:'Europe/London',hour12:false,...o}),hm=s=>LDN(new Date(s),{hour:'2-digit',minute:'2-digit'});
+function utc(day,t){const off=+LDN(new Date(day+'T12:00Z'),{hour:'2-digit'})-12;return new Date(Date.parse(`${day}T${t}Z`)-off*36e5).toISOString().slice(0,19)+'Z'}
+async function search(a,b,day,t,change){
+  const q=new URLSearchParams({fromPlace:a,toPlace:b,time:utc(day,t),transitModes:'RAIL',searchWindow:19800,numItineraries:6,maxTransfers:3,minTransferTime:change});
+  const r=await fetch('https://api.transitous.org/api/v1/plan?'+q);if(!r.ok)throw Error(r.status);
+  const out=[];
+  for(const it of(await r.json()).itineraries){
+    const l=it.legs.filter(x=>x.mode!=='WALK');if(!l.length)continue;
+    if(l.some((x,i)=>i&&(Date.parse(x.startTime)-Date.parse(l[i-1].endTime))/6e4<change))continue;
+    const s=l[0].startTime,e=l[l.length-1].endTime;
+    if(new Date(s).toLocaleDateString('en-CA',{timeZone:'Europe/London'})!==day)continue;
+    out.push([hm(s),hm(e),Math.round((Date.parse(e)-Date.parse(s))/6e4),l.slice(0,-1).map(x=>x.to.name)]);
+  }
+  return out;
+}
+// Transitous allows changes too tight for National Rail. 10 minutes matches National Rail,
+// except single changes at Wolverhampton, where shorter ones are valid.
+async function plan(name,day,t,back){
+  const a=back?D.ids[name]:D.ids.Shrewsbury,b=back?D.ids.Shrewsbury:D.ids[name];
+  const wv=x=>x[3].length===1&&x[3][0]==='Wolverhampton';
+  const guide=D.trains[DAYS[0]][name],tight=guide&&guide.o.concat(guide.r).some(x=>Array.isArray(x[3])&&wv(x));
+  let l=await search(a,b,day,t,10);if(tight)l=l.concat((await search(a,b,day,t,0)).filter(wv));
+  const m=x=>[mins(x[0]),mins(x[1])+(x[1]<x[0]?1440:0)];
+  l=[...new Map(l.map(x=>[x[0]+x[1],x])).values()];
+  return l.filter(x=>!l.some(y=>y!==x&&m(y)[0]>=m(x)[0]&&m(y)[1]<=m(x)[1])).sort((p,q)=>mins(p[0])-mins(q[0]));
+}
+async function trainsFor(name,day,ko){
+  const late=mins(ko)>16*60,key=`trains:${day}:${name}:${late?'late':'day'}`;
+  try{const c=JSON.parse(localStorage[key]);if(Date.now()-c.t<3*864e5)return c}catch(e){}
+  const c={t:Date.now(),o:await plan(name,day,late?'13:00':'08:30'),r:await plan(name,day,late?'19:00':'15:45',true)};
+  if(c.o.length)try{localStorage[key]=JSON.stringify(c)}catch(e){}
+  return c;
+}
+function trainRows(miles,ko,out,ret,title){
+  const by=mins(ko)-10-toGround(miles),from=mins(ko)+115+toGround(miles),srt=(a,b)=>mins(a[0])-mins(b[0]);
+  const all=out.filter(x=>mins(x[1])<=by).sort(srt),fast=Math.min(...all.map(x=>x[2])),ok=all.filter(x=>x[2]<=fast+20).slice(-5);
+  if(!ok.length)return`<p>${title} No trains were found that arrive in time, so check the link below.</p>`;
+  const r=ret.filter(x=>mins(x[0])>=from).sort(srt).slice(0,3);
+  return`<p>${title} The fastest takes ${fast} minutes.</p><p><b>Going: </b>the last trains that arrive in time. Latest in bold.</p>`+rows(ok,ok[ok.length-1])
+    +(r.length?'<p><b>Coming back: </b>first trains after full time.</p>'+rows(r):'<p><b>Coming back: </b>no train found after full time, so check the link below.</p>');
+}
+async function showTrains(el){
+  const{name,ko,miles}=el.dataset,day=el.dataset.day,guide=why=>{const g=D.trains[DAYS[0]][name];
+    return mins(ko)>16*60?`<p>${why}</p>`:trainRows(+miles,ko,g.o,g.r,`${why} These are from ${nice(DAYS[0])}, as a guide.`)};
+  if(DAYS.includes(day)&&mins(ko)<=16*60){const g=D.trains[day][name];el.innerHTML=trainRows(+miles,ko,g.o,g.r,`Trains on ${nice(day)}.`);return}
+  const today=new Date().toLocaleDateString('en-CA');
+  if(day<today){el.innerHTML=guide('This date has passed.');return}
+  if(Date.parse(day)-Date.parse(today)>91*864e5){el.innerHTML=guide('The timetable for this date is not out yet. It usually appears up to 12 weeks ahead.');return}
+  el.innerHTML=`<p>Finding trains for ${nice(day)}.</p>`;
+  try{const c=await trainsFor(name,day,ko);el.innerHTML=c.o.length?trainRows(+miles,ko,c.o,c.r,`Trains on ${nice(day)}.`):guide('No trains were found for this date.')}
+  catch(e){el.innerHTML=guide('Trains for this date could not be loaded.')}
+}
+function nrUrl(s,day,ko,back){
+  const c=D.crs[s.name],[y,m,d]=day.split('-'),mm=x=>String(x).padStart(2,'0');
+  const t=back?mins(ko)+115+toGround(s.miles):mins(ko)-10-toGround(s.miles),q=Math.floor(t/15)*15;
+  return`https://www.nationalrail.co.uk/journey-planner/?type=single&origin=${back?c:'SHR'}&destination=${back?'SHR':c}&leavingType=${back?'departing':'arriving'}&leavingDate=${d}${m}${y.slice(2)}&leavingHour=${mm(Math.floor(q/60)%24)}&leavingMin=${mm(q%60)}&adults=1&extraTime=0`;
+}
+const chg=x=>typeof x[3]==='number'?x[3]+(x[3]===1?' change':' changes'):x[3].length?'Change at '+x[3].map(esc).join(', '):'Direct';
+const rows=(l,pick)=>'<table><tr><th>Leaves</th><th>Arrives</th><th>Minutes</th><th>Changes</th></tr>'+l.map(x=>`<tr${x===pick?' class="pick"':''}><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td><td>${chg(x)}</td></tr>`).join('')+'</table>';
+
+function card(f,day){
+  const s=f.s,g=D.grounds[f.home],home=s.name==='Shrewsbury';
+  const walk=s.miles<=2?`about ${s.miles} mile${s.miles===1?'':'s'}, ${toGround(s.miles)} minutes on foot`:`about ${s.miles} miles, so allow for a bus or taxi`;
+  let d=`<p>${esc(s.name)} station to ${esc(g.ground)}: ${walk}.</p>`;
+  if(!home)d+=`<div data-name="${esc(s.name)}" data-day="${day}" data-ko="${f.ko}" data-miles="${s.miles}"></div>`;
+  d+=`<div class="links">${home?'':`<a href="${nrUrl(s,day,f.ko)}" target="_blank" rel="noopener">Check trains there</a><a href="${nrUrl(s,day,f.ko,1)}" target="_blank" rel="noopener">Check trains back</a>`}<a href="https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(s.name+' railway station')}&destination=${g.lat},${g.lon}" target="_blank" rel="noopener">Station to ground map</a></div>`;
+  return`<details class="m${s.fast>60?' far':''}"><summary><div class="t${home?' h':''}">${home?'Home':s.fast}<small>${home?'no train':s.worst?`to ${s.worst} min`:'min'}</small></div><div><div class="g">${esc(f.home)} v ${esc(f.away)}</div><div class="s">${esc(f.league)} (${tierText(D.tiers[f.league])})</div><div class="s">${home?'':'Train to '+esc(s.name)+', '}${esc(g.ground)}</div></div><div class="ko">${f.off?'Postponed':f.ko}<small>kick-off</small></div></summary><div class="d">${d}</div></details>`;
+}
+const wanted=k=>f=>k==='any'||(k==='std'?usual(f):f.ko===k);
+function draw(){
+  if(!cur)return;const day=cur.day;
+  const{lim,ko:k}=cur,notes=[];
+  const all=fixtures(day).map(f=>({...f,s:best(f.home,day,f.ko)})).filter(f=>f.s&&f.s.fast<=lim);
+  const show=all.filter(wanted(k));
+  const by=$('sort').value==='time'?(a,b)=>a.s.fast-b.s.fast||tierRank(D.tiers[a.league])-tierRank(D.tiers[b.league]):(a,b)=>tierRank(D.tiers[a.league])-tierRank(D.tiers[b.league])||a.s.fast-b.s.fast;
+  show.sort(by);
+  if(/-12-2[56]$/.test(day))notes.unshift('Few or no trains usually run on Christmas Day and Boxing Day, so most of these games will not be reachable by train.');
+  const last=D.fixtures[D.fixtures.length-1][1],lowLast=D.fixtures.filter(f=>D.tiers[f[0]]>=6).map(f=>f[1]).pop();
+  if(day>lowLast&&day<=last)notes.push(`Regular-season games at tiers 6 and 7 finish by ${nice(lowLast)}. Play-offs are not included.`);
+  if(day>last)notes.push(`Fixtures are loaded up to ${nice(last)}.`);
+  if(day<D.built)notes.push(`This page only holds fixtures from ${nice(D.built)} onwards.`);
+  $('notes').innerHTML=notes.map(n=>`<p class="note">${esc(n)}</p>`).join('');
+  const hid=all.length-show.length,n=show.length;
+  $('sum').textContent=`${nice(day)}: ${n||'no'} ${k==='15:00'?'3pm ':''}game${n===1?'':'s'} within ${lim} minutes by train.`+(hid?` ${hid} more kick${hid===1?'s':''} off at other times.`:'');
+  const a=show.filter(f=>f.s.fast<=60),b=show.filter(f=>f.s.fast>60&&f.s.fast<=90),c=show.filter(f=>f.s.fast>90);
+  const sec=(t,l)=>l.length?`<h2>${t} <span>(${l.length})</span></h2>`+l.map(f=>card(f,day)).join(''):'';
+  $('list').innerHTML=sec('Within 60 minutes',a)+sec('60 to 90 minutes',b)+sec('90 to 120 minutes',c);
+}
+async function go(e){
+  if(e)e.preventDefault();
+  const day=$('date').value;if(!day){$('sum').textContent='Choose a date first.';return}
+  const want={day,lim:+$('lim').value,ko:$('ko').value};
+  $('go').disabled=true;cur=null;$('notes').innerHTML=$('list').innerHTML='';$('sum').textContent='Finding games.';
+  try{
+    await refresh(day);
+    cur=want;draw();
+  }catch(err){$('sum').textContent='Something went wrong. Press Go to try again.';console.error(err)}
+  $('go').disabled=false;
+}
+$('form').addEventListener('submit',go);
+$('sort').addEventListener('change',draw);
+$('list').addEventListener('toggle',e=>{const b=e.target.open&&e.target.querySelector('[data-name]');if(b&&!b.innerHTML)showTrains(b)},true);
+(async()=>{
+  const q=location.hash.slice(1),t=new Date();t.setDate(t.getDate()+(6-t.getDay()+7)%7);
+  $('date').value=/^\d{4}-\d\d-\d\d$/.test(q)?q:t.toLocaleDateString('en-CA');
+  $('go').disabled=true;
+  try{
+    const[a,b]=await Promise.all(['data.json','fixtures.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(u);return r.json()})));
+    D={...a,fixtures:b.fixtures,built:b.updated};DAYS=Object.keys(D.trains).sort();
+    $('built').textContent=`Levels 1 to 5 are checked when you press Go; other fixtures were updated on ${nice(D.built)}.`;
+    $('sum').textContent='Choose a date and press Go.';$('go').disabled=false;
+  }catch(e){$('sum').textContent='The fixtures could not be loaded. Reload the page to try again.';console.error(e)}
+})();
+</script>
+</body>
+</html>

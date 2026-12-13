@@ -1,0 +1,4583 @@
+{
+"updated": "2026-12-13",
+"fixtures": [
+[
+"Premier League",
+"2026-12-13",
+"16:30",
+"Coventry City",
+"Aston Villa"
+],
+[
+"Northern Premier",
+"2026-12-15",
+"19:45",
+"Ashton United",
+"Bury"
+],
+[
+"Southern Premier Central",
+"2026-12-15",
+"19:45",
+"Alvechurch",
+"Leighton Town"
+],
+[
+"Southern Premier Central",
+"2026-12-15",
+"19:45",
+"Halesowen Town FC",
+"Peterborough Sports"
+],
+[
+"League Two",
+"2026-12-17",
+"20:00",
+"Crewe Alexandra",
+"Salford City"
+],
+[
+"Cymru Premier",
+"2026-12-18",
+"19:45",
+"Airbus UK Broughton",
+"Llandudno FC"
+],
+[
+"Cymru Premier",
+"2026-12-18",
+"19:45",
+"Cardiff Met University",
+"Connah's Quay"
+],
+[
+"Cymru Premier",
+"2026-12-18",
+"19:45",
+"Colwyn Bay",
+"TNS"
+],
+[
+"Cymru Premier",
+"2026-12-18",
+"19:45",
+"Flint Town United",
+"Trefelin BGC"
+],
+[
+"Championship",
+"2026-12-18",
+"20:00",
+"West Bromwich Albion",
+"Sheffield United"
+],
+[
+"Championship",
+"2026-12-19",
+"12:30",
+"Birmingham City",
+"West Ham United"
+],
+[
+"Championship",
+"2026-12-19",
+"15:00",
+"Derby County",
+"Lincoln City"
+],
+[
+"Championship",
+"2026-12-19",
+"15:00",
+"Wrexham",
+"Queens Park Rangers"
+],
+[
+"League One",
+"2026-12-19",
+"15:00",
+"Stockport County",
+"Milton Keynes Dons"
+],
+[
+"League One",
+"2026-12-19",
+"15:00",
+"Wigan Athletic",
+"Peterborough United"
+],
+[
+"League Two",
+"2026-12-19",
+"15:00",
+"Newport County",
+"Oldham Athletic"
+],
+[
+"League Two",
+"2026-12-19",
+"15:00",
+"Port Vale",
+"Rotherham United"
+],
+[
+"League Two",
+"2026-12-19",
+"15:00",
+"Walsall",
+"Shrewsbury Town"
+],
+[
+"National League North",
+"2026-12-19",
+"15:00",
+"AFC Telford United",
+"Worksop Town"
+],
+[
+"Northern Premier",
+"2026-12-19",
+"15:00",
+"Ashton United",
+"FC United of Manchester"
+],
+[
+"Northern Premier",
+"2026-12-19",
+"15:00",
+"Avro",
+"Warrington Rylands"
+],
+[
+"Northern Premier",
+"2026-12-19",
+"15:00",
+"Bamber Bridge",
+"Ilkeston Town"
+],
+[
+"Northern Premier",
+"2026-12-19",
+"15:00",
+"Warrington Town",
+"Stockton Town"
+],
+[
+"Premier League",
+"2026-12-19",
+"15:00",
+"Manchester City",
+"Hull City"
+],
+[
+"Southern Premier Central",
+"2026-12-19",
+"15:00",
+"Alvechurch",
+"Stratford Town"
+],
+[
+"Southern Premier Central",
+"2026-12-19",
+"15:00",
+"Bromsgrove Sporting",
+"Stamford AFC"
+],
+[
+"Southern Premier Central",
+"2026-12-19",
+"15:00",
+"Halesowen Town FC",
+"Leiston"
+],
+[
+"Southern Premier Central",
+"2026-12-19",
+"15:00",
+"Racing Club Warwick",
+"Stourbridge"
+],
+[
+"National League",
+"2026-12-19",
+"17:30",
+"Altrincham",
+"Boreham Wood"
+],
+[
+"Premier League",
+"2026-12-19",
+"17:30",
+"Liverpool",
+"Tottenham Hotspur"
+],
+[
+"National League",
+"2026-12-19",
+"19:45",
+"Tamworth",
+"Hartlepool United"
+],
+[
+"Championship",
+"2026-12-26",
+"12:30",
+"Bolton Wanderers",
+"Burnley"
+],
+[
+"Premier League",
+"2026-12-26",
+"12:30",
+"Aston Villa",
+"Leeds United"
+],
+[
+"Cymru Premier",
+"2026-12-26",
+"14:30",
+"Connah's Quay",
+"TNS"
+],
+[
+"Cymru Premier",
+"2026-12-26",
+"14:30",
+"Llandudno FC",
+"Colwyn Bay"
+],
+[
+"Championship",
+"2026-12-26",
+"15:00",
+"Cardiff City",
+"Millwall"
+],
+[
+"Championship",
+"2026-12-26",
+"15:00",
+"Preston North End",
+"Derby County"
+],
+[
+"Championship",
+"2026-12-26",
+"15:00",
+"Stoke City",
+"Wrexham"
+],
+[
+"Championship",
+"2026-12-26",
+"15:00",
+"Wolverhampton Wanderers",
+"Swansea City"
+],
+[
+"League One",
+"2026-12-26",
+"15:00",
+"Burton Albion",
+"Sheffield Wednesday"
+],
+[
+"League Two",
+"2026-12-26",
+"15:00",
+"Cheltenham Town",
+"Port Vale"
+],
+[
+"League Two",
+"2026-12-26",
+"15:00",
+"Salford City",
+"Grimsby Town"
+],
+[
+"League Two",
+"2026-12-26",
+"15:00",
+"Shrewsbury Town",
+"Swindon Town"
+],
+[
+"League Two",
+"2026-12-26",
+"15:00",
+"Tranmere Rovers",
+"Accrington Stanley"
+],
+[
+"National League",
+"2026-12-26",
+"15:00",
+"Kidderminster Harriers",
+"Forest Green Rovers"
+],
+[
+"National League",
+"2026-12-26",
+"15:00",
+"Solihull Moors",
+"Tamworth"
+],
+[
+"National League North",
+"2026-12-26",
+"15:00",
+"Chester FC",
+"AFC Telford United"
+],
+[
+"National League North",
+"2026-12-26",
+"15:00",
+"Hereford FC",
+"Merthyr Town"
+],
+[
+"National League North",
+"2026-12-26",
+"15:00",
+"Macclesfield FC",
+"Buxton"
+],
+[
+"Northern Premier",
+"2026-12-26",
+"15:00",
+"Curzon Ashton",
+"Avro"
+],
+[
+"Northern Premier",
+"2026-12-26",
+"15:00",
+"FC United of Manchester",
+"Bury"
+],
+[
+"Northern Premier",
+"2026-12-26",
+"15:00",
+"Hyde United",
+"Ashton United"
+],
+[
+"Northern Premier",
+"2026-12-26",
+"15:00",
+"Warrington Rylands",
+"Warrington Town"
+],
+[
+"Premier League",
+"2026-12-26",
+"15:00",
+"Everton",
+"Sunderland"
+],
+[
+"Southern Premier Central",
+"2026-12-26",
+"15:00",
+"Racing Club Warwick",
+"Leamington"
+],
+[
+"Southern Premier Central",
+"2026-12-26",
+"15:00",
+"Redditch United",
+"Alvechurch"
+],
+[
+"Southern Premier Central",
+"2026-12-26",
+"15:00",
+"Rushall Olympic",
+"Stratford Town"
+],
+[
+"Southern Premier Central",
+"2026-12-26",
+"15:00",
+"Stourbridge",
+"Bromsgrove Sporting"
+],
+[
+"Southern Premier South",
+"2026-12-26",
+"15:00",
+"Malvern Town",
+"Evesham United"
+],
+[
+"Premier League",
+"2026-12-27",
+"14:00",
+"Coventry City",
+"Chelsea"
+],
+[
+"Premier League",
+"2026-12-27",
+"16:30",
+"Manchester United",
+"Nottingham Forest"
+],
+[
+"National League",
+"2026-12-28",
+"15:00",
+"Altrincham",
+"Barrow"
+],
+[
+"National League",
+"2026-12-28",
+"15:00",
+"Tamworth",
+"Kidderminster Harriers"
+],
+[
+"National League North",
+"2026-12-28",
+"15:00",
+"AFC Telford United",
+"Macclesfield FC"
+],
+[
+"National League North",
+"2026-12-28",
+"15:00",
+"Hednesford",
+"Chorley"
+],
+[
+"Southern Premier Central",
+"2026-12-28",
+"15:00",
+"Worcester City",
+"Halesowen Town FC"
+],
+[
+"Championship",
+"2026-12-29",
+"18:00",
+"Wrexham",
+"Blackburn Rovers"
+],
+[
+"Championship",
+"2026-12-29",
+"19:45",
+"Derby County",
+"Sheffield United"
+],
+[
+"Championship",
+"2026-12-29",
+"19:45",
+"West Bromwich Albion",
+"Preston North End"
+],
+[
+"League One",
+"2026-12-29",
+"19:45",
+"Stockport County",
+"Huddersfield Town"
+],
+[
+"League One",
+"2026-12-29",
+"19:45",
+"Wigan Athletic",
+"Notts County"
+],
+[
+"League Two",
+"2026-12-29",
+"19:45",
+"Crewe Alexandra",
+"Tranmere Rovers"
+],
+[
+"League Two",
+"2026-12-29",
+"19:45",
+"Newport County",
+"Shrewsbury Town"
+],
+[
+"League Two",
+"2026-12-29",
+"19:45",
+"Port Vale",
+"Bristol Rovers"
+],
+[
+"League Two",
+"2026-12-29",
+"19:45",
+"Walsall",
+"Chesterfield"
+],
+[
+"Championship",
+"2026-12-29",
+"20:00",
+"Birmingham City",
+"Cardiff City"
+],
+[
+"Premier League",
+"2026-12-29",
+"20:15",
+"Everton",
+"Manchester City"
+],
+[
+"Premier League",
+"2026-12-30",
+"19:30",
+"Coventry City",
+"Brentford"
+],
+[
+"Premier League",
+"2026-12-30",
+"19:30",
+"Manchester United",
+"Sunderland"
+],
+[
+"Premier League",
+"2026-12-30",
+"20:15",
+"Aston Villa",
+"Liverpool"
+],
+[
+"Cymru Premier",
+"2026-12-31",
+"12:30",
+"Cardiff Met University",
+"Barry Town"
+],
+[
+"Cymru Premier",
+"2026-12-31",
+"12:30",
+"TNS",
+"Holywell Town"
+],
+[
+"Cymru Premier",
+"2027-01-01",
+"14:30",
+"Airbus UK Broughton",
+"Connah's Quay"
+],
+[
+"Cymru Premier",
+"2027-01-01",
+"14:30",
+"Flint Town United",
+"Llandudno FC"
+],
+[
+"Championship",
+"2027-01-01",
+"15:00",
+"Birmingham City",
+"Portsmouth"
+],
+[
+"Championship",
+"2027-01-01",
+"15:00",
+"Derby County",
+"Blackburn Rovers"
+],
+[
+"Championship",
+"2027-01-01",
+"15:00",
+"West Bromwich Albion",
+"Stoke City"
+],
+[
+"Championship",
+"2027-01-01",
+"15:00",
+"Wrexham",
+"Bolton Wanderers"
+],
+[
+"League One",
+"2027-01-01",
+"15:00",
+"Wigan Athletic",
+"Bradford City"
+],
+[
+"League Two",
+"2027-01-01",
+"15:00",
+"Crewe Alexandra",
+"Oldham Athletic"
+],
+[
+"League Two",
+"2027-01-01",
+"15:00",
+"Newport County",
+"Barnet"
+],
+[
+"League Two",
+"2027-01-01",
+"15:00",
+"Port Vale",
+"Fleetwood Town"
+],
+[
+"League Two",
+"2027-01-01",
+"15:00",
+"Walsall",
+"Cheltenham Town"
+],
+[
+"Cymru Premier",
+"2027-01-01",
+"17:15",
+"Colwyn Bay",
+"Caernarfon"
+],
+[
+"League One",
+"2027-01-02",
+"15:00",
+"Stockport County",
+"Burton Albion"
+],
+[
+"National League",
+"2027-01-02",
+"15:00",
+"Altrincham",
+"Yeovil Town"
+],
+[
+"National League",
+"2027-01-02",
+"15:00",
+"Tamworth",
+"Gateshead"
+],
+[
+"National League North",
+"2027-01-02",
+"15:00",
+"AFC Telford United",
+"Marine"
+],
+[
+"National League North",
+"2027-01-02",
+"15:00",
+"Hednesford",
+"Macclesfield FC"
+],
+[
+"Northern Premier",
+"2027-01-02",
+"15:00",
+"Ashton United",
+"Curzon Ashton"
+],
+[
+"Northern Premier",
+"2027-01-02",
+"15:00",
+"Avro",
+"FC United of Manchester"
+],
+[
+"Northern Premier",
+"2027-01-02",
+"15:00",
+"Bamber Bridge",
+"Warrington Rylands"
+],
+[
+"Northern Premier",
+"2027-01-02",
+"15:00",
+"Warrington Town",
+"Leek Town"
+],
+[
+"Premier League",
+"2027-01-02",
+"15:00",
+"Liverpool",
+"Coventry City"
+],
+[
+"Southern Premier Central",
+"2027-01-02",
+"15:00",
+"Alvechurch",
+"Rushall Olympic"
+],
+[
+"Southern Premier Central",
+"2027-01-02",
+"15:00",
+"Bromsgrove Sporting",
+"Worcester City"
+],
+[
+"Southern Premier Central",
+"2027-01-02",
+"15:00",
+"Halesowen Town FC",
+"Redditch United"
+],
+[
+"Southern Premier Central",
+"2027-01-02",
+"15:00",
+"Leamington",
+"Stourbridge"
+],
+[
+"Premier League",
+"2027-01-03",
+"16:30",
+"Manchester City",
+"Tottenham Hotspur"
+],
+[
+"Premier League",
+"2027-01-05",
+"19:30",
+"Everton",
+"Aston Villa"
+],
+[
+"Premier League",
+"2027-01-07",
+"20:00",
+"Manchester United",
+"Newcastle United"
+],
+[
+"League Two",
+"2027-01-09",
+"12:30",
+"Shrewsbury Town",
+"Walsall"
+],
+[
+"League Two",
+"2027-01-09",
+"15:00",
+"Cheltenham Town",
+"Gillingham"
+],
+[
+"League Two",
+"2027-01-09",
+"15:00",
+"Salford City",
+"Crewe Alexandra"
+],
+[
+"League Two",
+"2027-01-09",
+"15:00",
+"Tranmere Rovers",
+"Swindon Town"
+],
+[
+"National League",
+"2027-01-09",
+"15:00",
+"Kidderminster Harriers",
+"Altrincham"
+],
+[
+"National League",
+"2027-01-09",
+"15:00",
+"Solihull Moors",
+"Wealdstone"
+],
+[
+"National League North",
+"2027-01-09",
+"15:00",
+"Chester FC",
+"Spennymoor Town"
+],
+[
+"National League North",
+"2027-01-09",
+"15:00",
+"Hereford FC",
+"Morecambe"
+],
+[
+"National League North",
+"2027-01-09",
+"15:00",
+"Macclesfield FC",
+"Oxford City"
+],
+[
+"Northern Premier",
+"2027-01-09",
+"15:00",
+"Bamber Bridge",
+"Guiseley"
+],
+[
+"Northern Premier",
+"2027-01-09",
+"15:00",
+"FC United of Manchester",
+"Ilkeston Town"
+],
+[
+"Northern Premier",
+"2027-01-09",
+"15:00",
+"Warrington Town",
+"Redcar Athletic"
+],
+[
+"Southern Premier Central",
+"2027-01-09",
+"15:00",
+"Alvechurch",
+"Halesowen Town FC"
+],
+[
+"Southern Premier Central",
+"2027-01-09",
+"15:00",
+"Racing Club Warwick",
+"Leighton Town"
+],
+[
+"Southern Premier Central",
+"2027-01-09",
+"15:00",
+"Redditch United",
+"Leamington"
+],
+[
+"Southern Premier Central",
+"2027-01-09",
+"15:00",
+"Rushall Olympic",
+"Anstey Nomads"
+],
+[
+"Southern Premier Central",
+"2027-01-09",
+"15:00",
+"Stourbridge",
+"Worcester City"
+],
+[
+"League One",
+"2027-01-09",
+"20:00",
+"Burton Albion",
+"Blackpool"
+],
+[
+"National League",
+"2027-01-12",
+"19:45",
+"Kidderminster Harriers",
+"Scunthorpe United"
+],
+[
+"Southern Premier Central",
+"2027-01-12",
+"19:45",
+"Bromsgrove Sporting",
+"Racing Club Warwick"
+],
+[
+"Championship",
+"2027-01-16",
+"12:30",
+"Stoke City",
+"Derby County"
+],
+[
+"Championship",
+"2027-01-16",
+"12:30",
+"Wolverhampton Wanderers",
+"Burnley"
+],
+[
+"Premier League",
+"2027-01-16",
+"12:30",
+"Coventry City",
+"Everton"
+],
+[
+"Championship",
+"2027-01-16",
+"15:00",
+"Bolton Wanderers",
+"Southampton"
+],
+[
+"Championship",
+"2027-01-16",
+"15:00",
+"Cardiff City",
+"Middlesbrough"
+],
+[
+"Championship",
+"2027-01-16",
+"15:00",
+"Preston North End",
+"Wrexham"
+],
+[
+"League One",
+"2027-01-16",
+"15:00",
+"Burton Albion",
+"Peterborough United"
+],
+[
+"League Two",
+"2027-01-16",
+"15:00",
+"Cheltenham Town",
+"Oldham Athletic"
+],
+[
+"League Two",
+"2027-01-16",
+"15:00",
+"Walsall",
+"Swindon Town"
+],
+[
+"National League North",
+"2027-01-16",
+"15:00",
+"AFC Telford United",
+"Harborough Town FC"
+],
+[
+"National League North",
+"2027-01-16",
+"15:00",
+"Chester FC",
+"Buxton"
+],
+[
+"National League North",
+"2027-01-16",
+"15:00",
+"Hednesford",
+"Hebburn Town"
+],
+[
+"National League North",
+"2027-01-16",
+"15:00",
+"Macclesfield FC",
+"Spennymoor Town"
+],
+[
+"Northern Premier",
+"2027-01-16",
+"15:00",
+"Ashton United",
+"Bamber Bridge"
+],
+[
+"Northern Premier",
+"2027-01-16",
+"15:00",
+"Avro",
+"Alfreton Town"
+],
+[
+"Northern Premier",
+"2027-01-16",
+"15:00",
+"Curzon Ashton",
+"Emley"
+],
+[
+"Northern Premier",
+"2027-01-16",
+"15:00",
+"Hyde United",
+"Lancaster City"
+],
+[
+"Northern Premier",
+"2027-01-16",
+"15:00",
+"Warrington Rylands",
+"Bury"
+],
+[
+"Premier League",
+"2027-01-16",
+"15:00",
+"Liverpool",
+"Crystal Palace"
+],
+[
+"Premier League",
+"2027-01-16",
+"15:00",
+"Manchester City",
+"Nottingham Forest"
+],
+[
+"Southern Premier Central",
+"2027-01-16",
+"15:00",
+"Bromsgrove Sporting",
+"Real Bedford"
+],
+[
+"Southern Premier Central",
+"2027-01-16",
+"15:00",
+"Halesowen Town FC",
+"Kettering Town"
+],
+[
+"Southern Premier Central",
+"2027-01-16",
+"15:00",
+"Leamington",
+"Stratford Town"
+],
+[
+"Southern Premier Central",
+"2027-01-16",
+"15:00",
+"Worcester City",
+"Rushall Olympic"
+],
+[
+"Southern Premier South",
+"2027-01-16",
+"15:00",
+"Malvern Town",
+"Plymouth Parkway"
+],
+[
+"Premier League",
+"2027-01-16",
+"17:30",
+"Aston Villa",
+"Manchester United"
+],
+[
+"League One",
+"2027-01-19",
+"19:45",
+"Stockport County",
+"Doncaster Rovers"
+],
+[
+"League Two",
+"2027-01-19",
+"19:45",
+"Crewe Alexandra",
+"Exeter City"
+],
+[
+"League Two",
+"2027-01-19",
+"19:45",
+"Port Vale",
+"Gillingham"
+],
+[
+"League Two",
+"2027-01-19",
+"19:45",
+"Salford City",
+"Bristol Rovers"
+],
+[
+"League Two",
+"2027-01-19",
+"19:45",
+"Shrewsbury Town",
+"Crawley Town"
+],
+[
+"League Two",
+"2027-01-19",
+"19:45",
+"Tranmere Rovers",
+"Northampton Town"
+],
+[
+"League Two",
+"2027-01-19",
+"20:00",
+"Newport County",
+"Rotherham United"
+],
+[
+"Northern Premier",
+"2027-01-20",
+"19:45",
+"Avro",
+"Emley"
+],
+[
+"League One",
+"2027-01-20",
+"20:00",
+"Wigan Athletic",
+"Oxford United"
+],
+[
+"Cymru Premier",
+"2027-01-22",
+"19:45",
+"Connah's Quay",
+"Briton Ferry"
+],
+[
+"Cymru Premier",
+"2027-01-22",
+"19:45",
+"Llandudno FC",
+"Penybont"
+],
+[
+"Championship",
+"2027-01-22",
+"20:00",
+"Preston North End",
+"Stoke City"
+],
+[
+"Championship",
+"2027-01-23",
+"12:30",
+"Birmingham City",
+"Lincoln City"
+],
+[
+"Championship",
+"2027-01-23",
+"12:30",
+"West Bromwich Albion",
+"West Ham United"
+],
+[
+"League One",
+"2027-01-23",
+"12:30",
+"Wigan Athletic",
+"Huddersfield Town"
+],
+[
+"League Two",
+"2027-01-23",
+"12:30",
+"Salford City",
+"Walsall"
+],
+[
+"Championship",
+"2027-01-23",
+"15:00",
+"Derby County",
+"Millwall"
+],
+[
+"Championship",
+"2027-01-23",
+"15:00",
+"Wrexham",
+"Sheffield United"
+],
+[
+"League One",
+"2027-01-23",
+"15:00",
+"Stockport County",
+"Notts County"
+],
+[
+"League Two",
+"2027-01-23",
+"15:00",
+"Crewe Alexandra",
+"Chesterfield"
+],
+[
+"League Two",
+"2027-01-23",
+"15:00",
+"Newport County",
+"Cheltenham Town"
+],
+[
+"League Two",
+"2027-01-23",
+"15:00",
+"Port Vale",
+"York City"
+],
+[
+"League Two",
+"2027-01-23",
+"15:00",
+"Shrewsbury Town",
+"Rotherham United"
+],
+[
+"League Two",
+"2027-01-23",
+"15:00",
+"Tranmere Rovers",
+"Crawley Town"
+],
+[
+"National League",
+"2027-01-23",
+"15:00",
+"Altrincham",
+"Sutton United"
+],
+[
+"National League North",
+"2027-01-23",
+"15:00",
+"Hereford FC",
+"Bedford Town"
+],
+[
+"Northern Premier",
+"2027-01-23",
+"15:00",
+"Avro",
+"Gainsborough"
+],
+[
+"Northern Premier",
+"2027-01-23",
+"15:00",
+"Curzon Ashton",
+"Lancaster City"
+],
+[
+"Northern Premier",
+"2027-01-23",
+"15:00",
+"Warrington Town",
+"FC United of Manchester"
+],
+[
+"Southern Premier Central",
+"2027-01-23",
+"15:00",
+"Alvechurch",
+"Peterborough Sports"
+],
+[
+"Southern Premier Central",
+"2027-01-23",
+"15:00",
+"Racing Club Warwick",
+"Bishop's Stortford"
+],
+[
+"Southern Premier Central",
+"2027-01-23",
+"15:00",
+"Redditch United",
+"Anstey Nomads"
+],
+[
+"Southern Premier Central",
+"2027-01-23",
+"15:00",
+"Rushall Olympic",
+"Leighton Town"
+],
+[
+"Southern Premier Central",
+"2027-01-23",
+"15:00",
+"Stourbridge",
+"Bury Town"
+],
+[
+"Championship",
+"2027-01-24",
+"12:00",
+"Cardiff City",
+"Wolverhampton Wanderers"
+],
+[
+"Premier League",
+"2027-01-24",
+"14:00",
+"Everton",
+"Brentford"
+],
+[
+"Premier League",
+"2027-01-24",
+"16:30",
+"Manchester United",
+"Liverpool"
+],
+[
+"Championship",
+"2027-01-26",
+"19:45",
+"Bolton Wanderers",
+"Charlton Athletic"
+],
+[
+"Championship",
+"2027-01-26",
+"19:45",
+"Stoke City",
+"Blackburn Rovers"
+],
+[
+"National League",
+"2027-01-26",
+"19:45",
+"Kidderminster Harriers",
+"Harrogate Town"
+],
+[
+"National League",
+"2027-01-26",
+"19:45",
+"Solihull Moors",
+"Hartlepool United"
+],
+[
+"National League",
+"2027-01-26",
+"19:45",
+"Tamworth",
+"Carlisle United"
+],
+[
+"National League North",
+"2027-01-26",
+"19:45",
+"Chester FC",
+"Harborough Town FC"
+],
+[
+"National League North",
+"2027-01-26",
+"19:45",
+"Hereford FC",
+"Brackley Town"
+],
+[
+"Championship",
+"2027-01-27",
+"19:45",
+"Wolverhampton Wanderers",
+"Bristol City"
+],
+[
+"National League",
+"2027-01-29",
+"19:45",
+"Solihull Moors",
+"Harrogate Town"
+],
+[
+"Championship",
+"2027-01-30",
+"12:30",
+"Bolton Wanderers",
+"Derby County"
+],
+[
+"Championship",
+"2027-01-30",
+"12:30",
+"Wolverhampton Wanderers",
+"Wrexham"
+],
+[
+"Premier League",
+"2027-01-30",
+"12:30",
+"Liverpool",
+"Everton"
+],
+[
+"Championship",
+"2027-01-30",
+"15:00",
+"Stoke City",
+"Portsmouth"
+],
+[
+"League One",
+"2027-01-30",
+"15:00",
+"Burton Albion",
+"Wycombe Wanderers"
+],
+[
+"League Two",
+"2027-01-30",
+"15:00",
+"Cheltenham Town",
+"Tranmere Rovers"
+],
+[
+"League Two",
+"2027-01-30",
+"15:00",
+"Walsall",
+"Colchester United"
+],
+[
+"National League",
+"2027-01-30",
+"15:00",
+"Kidderminster Harriers",
+"AFC Hornchurch"
+],
+[
+"National League",
+"2027-01-30",
+"15:00",
+"Tamworth",
+"Boreham Wood"
+],
+[
+"National League North",
+"2027-01-30",
+"15:00",
+"AFC Telford United",
+"Radcliffe"
+],
+[
+"National League North",
+"2027-01-30",
+"15:00",
+"Hednesford",
+"Buxton"
+],
+[
+"National League North",
+"2027-01-30",
+"15:00",
+"Macclesfield FC",
+"Chester FC"
+],
+[
+"Northern Premier",
+"2027-01-30",
+"15:00",
+"Ashton United",
+"Avro"
+],
+[
+"Northern Premier",
+"2027-01-30",
+"15:00",
+"Bamber Bridge",
+"Stockton Town"
+],
+[
+"Northern Premier",
+"2027-01-30",
+"15:00",
+"FC United of Manchester",
+"Curzon Ashton"
+],
+[
+"Northern Premier",
+"2027-01-30",
+"15:00",
+"Hyde United",
+"Leek Town"
+],
+[
+"Northern Premier",
+"2027-01-30",
+"15:00",
+"Warrington Rylands",
+"Ilkeston Town"
+],
+[
+"Premier League",
+"2027-01-30",
+"15:00",
+"Aston Villa",
+"Ipswich Town"
+],
+[
+"Southern Premier Central",
+"2027-01-30",
+"15:00",
+"Bromsgrove Sporting",
+"Alvechurch"
+],
+[
+"Southern Premier Central",
+"2027-01-30",
+"15:00",
+"Halesowen Town FC",
+"Racing Club Warwick"
+],
+[
+"Southern Premier Central",
+"2027-01-30",
+"15:00",
+"Leamington",
+"Rushall Olympic"
+],
+[
+"Southern Premier Central",
+"2027-01-30",
+"15:00",
+"Worcester City",
+"Redditch United"
+],
+[
+"Southern Premier South",
+"2027-01-30",
+"15:00",
+"Malvern Town",
+"Basingstoke"
+],
+[
+"Premier League",
+"2027-01-31",
+"14:00",
+"Coventry City",
+"Leeds United"
+],
+[
+"Premier League",
+"2027-01-31",
+"16:30",
+"Manchester City",
+"Arsenal"
+],
+[
+"League Two",
+"2027-02-02",
+"19:45",
+"Walsall",
+"Barnet"
+],
+[
+"Cymru Premier",
+"2027-02-05",
+"19:45",
+"Airbus UK Broughton",
+"Barry Town"
+],
+[
+"Cymru Premier",
+"2027-02-05",
+"19:45",
+"Colwyn Bay",
+"Holywell Town"
+],
+[
+"Cymru Premier",
+"2027-02-05",
+"19:45",
+"Flint Town United",
+"Haverfordwest"
+],
+[
+"Cymru Premier",
+"2027-02-05",
+"19:45",
+"TNS",
+"Cardiff Met University"
+],
+[
+"National League",
+"2027-02-05",
+"19:45",
+"Altrincham",
+"Solihull Moors"
+],
+[
+"Championship",
+"2027-02-06",
+"12:30",
+"Wrexham",
+"Lincoln City"
+],
+[
+"League Two",
+"2027-02-06",
+"12:30",
+"Crewe Alexandra",
+"Port Vale"
+],
+[
+"League Two",
+"2027-02-06",
+"12:30",
+"Tranmere Rovers",
+"Newport County"
+],
+[
+"Championship",
+"2027-02-06",
+"15:00",
+"Birmingham City",
+"Stoke City"
+],
+[
+"Championship",
+"2027-02-06",
+"15:00",
+"Cardiff City",
+"Norwich City"
+],
+[
+"Championship",
+"2027-02-06",
+"15:00",
+"Derby County",
+"Southampton"
+],
+[
+"Championship",
+"2027-02-06",
+"15:00",
+"Preston North End",
+"West Ham United"
+],
+[
+"Championship",
+"2027-02-06",
+"15:00",
+"West Bromwich Albion",
+"Swansea City"
+],
+[
+"League One",
+"2027-02-06",
+"15:00",
+"Burton Albion",
+"Notts County"
+],
+[
+"League One",
+"2027-02-06",
+"15:00",
+"Wigan Athletic",
+"AFC Wimbledon"
+],
+[
+"League Two",
+"2027-02-06",
+"15:00",
+"Cheltenham Town",
+"Barnet"
+],
+[
+"League Two",
+"2027-02-06",
+"15:00",
+"Salford City",
+"Shrewsbury Town"
+],
+[
+"National League North",
+"2027-02-06",
+"15:00",
+"Chester FC",
+"Brackley Town"
+],
+[
+"National League North",
+"2027-02-06",
+"15:00",
+"Hereford FC",
+"Chorley"
+],
+[
+"Northern Premier",
+"2027-02-06",
+"15:00",
+"Avro",
+"Bury"
+],
+[
+"Northern Premier",
+"2027-02-06",
+"15:00",
+"Curzon Ashton",
+"Gainsborough"
+],
+[
+"Northern Premier",
+"2027-02-06",
+"15:00",
+"Warrington Town",
+"Ashton United"
+],
+[
+"Premier League",
+"2027-02-06",
+"15:00",
+"Everton",
+"Newcastle United"
+],
+[
+"Premier League",
+"2027-02-06",
+"15:00",
+"Manchester United",
+"Chelsea"
+],
+[
+"Southern Premier Central",
+"2027-02-06",
+"15:00",
+"Racing Club Warwick",
+"Bromsgrove Sporting"
+],
+[
+"Southern Premier Central",
+"2027-02-06",
+"15:00",
+"Rushall Olympic",
+"Bury Town"
+],
+[
+"Southern Premier Central",
+"2027-02-06",
+"15:00",
+"Stourbridge",
+"Bishop's Stortford"
+],
+[
+"Southern Premier Central",
+"2027-02-06",
+"15:00",
+"Worcester City",
+"Anstey Nomads"
+],
+[
+"League One",
+"2027-02-09",
+"19:45",
+"Stockport County",
+"Luton Town"
+],
+[
+"League Two",
+"2027-02-09",
+"19:45",
+"Newport County",
+"Salford City"
+],
+[
+"League Two",
+"2027-02-09",
+"19:45",
+"Port Vale",
+"Swindon Town"
+],
+[
+"League Two",
+"2027-02-09",
+"19:45",
+"Shrewsbury Town",
+"Rochdale"
+],
+[
+"League Two",
+"2027-02-09",
+"20:00",
+"Walsall",
+"Crewe Alexandra"
+],
+[
+"Premier League",
+"2027-02-10",
+"20:00",
+"Aston Villa",
+"AFC Bournemouth"
+],
+[
+"Premier League",
+"2027-02-10",
+"20:00",
+"Coventry City",
+"Liverpool"
+],
+[
+"Premier League",
+"2027-02-10",
+"20:00",
+"Everton",
+"Leeds United"
+],
+[
+"Premier League",
+"2027-02-10",
+"20:00",
+"Manchester United",
+"Brighton & Hove Albion"
+],
+[
+"Cymru Premier",
+"2027-02-12",
+"19:45",
+"Airbus UK Broughton",
+"Penybont"
+],
+[
+"Cymru Premier",
+"2027-02-12",
+"19:45",
+"Cardiff Met University",
+"Flint Town United"
+],
+[
+"Cymru Premier",
+"2027-02-12",
+"19:45",
+"Connah's Quay",
+"Colwyn Bay"
+],
+[
+"Cymru Premier",
+"2027-02-12",
+"19:45",
+"Llandudno FC",
+"Briton Ferry"
+],
+[
+"Championship",
+"2027-02-12",
+"20:00",
+"Birmingham City",
+"Derby County"
+],
+[
+"League Two",
+"2027-02-13",
+"12:30",
+"Port Vale",
+"Salford City"
+],
+[
+"Championship",
+"2027-02-13",
+"15:00",
+"Stoke City",
+"Watford"
+],
+[
+"Championship",
+"2027-02-13",
+"15:00",
+"Wolverhampton Wanderers",
+"Sheffield United"
+],
+[
+"Championship",
+"2027-02-13",
+"15:00",
+"Wrexham",
+"West Ham United"
+],
+[
+"League One",
+"2027-02-13",
+"15:00",
+"Stockport County",
+"Wigan Athletic"
+],
+[
+"League Two",
+"2027-02-13",
+"15:00",
+"Newport County",
+"Northampton Town"
+],
+[
+"League Two",
+"2027-02-13",
+"15:00",
+"Shrewsbury Town",
+"Fleetwood Town"
+],
+[
+"League Two",
+"2027-02-13",
+"15:00",
+"Walsall",
+"Exeter City"
+],
+[
+"National League",
+"2027-02-13",
+"15:00",
+"Tamworth",
+"Aldershot Town"
+],
+[
+"National League North",
+"2027-02-13",
+"15:00",
+"AFC Telford United",
+"Southport"
+],
+[
+"National League North",
+"2027-02-13",
+"15:00",
+"Hednesford",
+"Chester FC"
+],
+[
+"National League North",
+"2027-02-13",
+"15:00",
+"Macclesfield FC",
+"Bedford Town"
+],
+[
+"Northern Premier",
+"2027-02-13",
+"15:00",
+"Ashton United",
+"Quorn"
+],
+[
+"Northern Premier",
+"2027-02-13",
+"15:00",
+"Bamber Bridge",
+"Emley"
+],
+[
+"Northern Premier",
+"2027-02-13",
+"15:00",
+"FC United of Manchester",
+"Alfreton Town"
+],
+[
+"Northern Premier",
+"2027-02-13",
+"15:00",
+"Hyde United",
+"Cleethorpes Town"
+],
+[
+"Northern Premier",
+"2027-02-13",
+"15:00",
+"Warrington Rylands",
+"Leek Town"
+],
+[
+"Southern Premier Central",
+"2027-02-13",
+"15:00",
+"Alvechurch",
+"Banbury United"
+],
+[
+"Southern Premier Central",
+"2027-02-13",
+"15:00",
+"Bromsgrove Sporting",
+"Peterborough Sports"
+],
+[
+"Southern Premier Central",
+"2027-02-13",
+"15:00",
+"Halesowen Town FC",
+"Stratford Town"
+],
+[
+"Southern Premier Central",
+"2027-02-13",
+"15:00",
+"Leamington",
+"Stamford AFC"
+],
+[
+"Southern Premier Central",
+"2027-02-13",
+"15:00",
+"Redditch United",
+"Stourbridge"
+],
+[
+"Southern Premier South",
+"2027-02-13",
+"15:00",
+"Malvern Town",
+"Uxbridge"
+],
+[
+"Championship",
+"2027-02-14",
+"12:00",
+"Cardiff City",
+"Bolton Wanderers"
+],
+[
+"Championship",
+"2027-02-16",
+"19:45",
+"Derby County",
+"Queens Park Rangers"
+],
+[
+"Championship",
+"2027-02-16",
+"19:45",
+"Preston North End",
+"Birmingham City"
+],
+[
+"Championship",
+"2027-02-16",
+"19:45",
+"West Bromwich Albion",
+"Wrexham"
+],
+[
+"National League",
+"2027-02-16",
+"19:45",
+"Altrincham",
+"Gateshead"
+],
+[
+"National League",
+"2027-02-16",
+"19:45",
+"Kidderminster Harriers",
+"Boreham Wood"
+],
+[
+"National League North",
+"2027-02-16",
+"19:45",
+"AFC Telford United",
+"Hereford FC"
+],
+[
+"National League North",
+"2027-02-16",
+"19:45",
+"Hednesford",
+"Bedford Town"
+],
+[
+"National League North",
+"2027-02-16",
+"19:45",
+"Macclesfield FC",
+"Southport"
+],
+[
+"Championship",
+"2027-02-17",
+"19:45",
+"Bolton Wanderers",
+"Wolverhampton Wanderers"
+],
+[
+"National League",
+"2027-02-17",
+"19:45",
+"Solihull Moors",
+"Woking"
+],
+[
+"Cymru Premier",
+"2027-02-19",
+"19:45",
+"Colwyn Bay",
+"Flint Town United"
+],
+[
+"Cymru Premier",
+"2027-02-19",
+"19:45",
+"Connah's Quay",
+"Barry Town"
+],
+[
+"Cymru Premier",
+"2027-02-19",
+"19:45",
+"TNS",
+"Airbus UK Broughton"
+],
+[
+"Championship",
+"2027-02-20",
+"12:30",
+"West Bromwich Albion",
+"Wolverhampton Wanderers"
+],
+[
+"League One",
+"2027-02-20",
+"12:30",
+"Wigan Athletic",
+"Sheffield Wednesday"
+],
+[
+"League Two",
+"2027-02-20",
+"12:30",
+"Cheltenham Town",
+"Crawley Town"
+],
+[
+"Championship",
+"2027-02-20",
+"15:00",
+"Bolton Wanderers",
+"Norwich City"
+],
+[
+"Championship",
+"2027-02-20",
+"15:00",
+"Derby County",
+"Burnley"
+],
+[
+"Championship",
+"2027-02-20",
+"15:00",
+"Preston North End",
+"Queens Park Rangers"
+],
+[
+"League One",
+"2027-02-20",
+"15:00",
+"Burton Albion",
+"Oxford United"
+],
+[
+"League Two",
+"2027-02-20",
+"15:00",
+"Crewe Alexandra",
+"Colchester United"
+],
+[
+"League Two",
+"2027-02-20",
+"15:00",
+"Salford City",
+"Rotherham United"
+],
+[
+"League Two",
+"2027-02-20",
+"15:00",
+"Tranmere Rovers",
+"Gillingham"
+],
+[
+"National League",
+"2027-02-20",
+"15:00",
+"Altrincham",
+"AFC Fylde"
+],
+[
+"National League",
+"2027-02-20",
+"15:00",
+"Kidderminster Harriers",
+"Woking"
+],
+[
+"National League",
+"2027-02-20",
+"15:00",
+"Solihull Moors",
+"Yeovil Town"
+],
+[
+"National League North",
+"2027-02-20",
+"15:00",
+"Chester FC",
+"South Shields"
+],
+[
+"National League North",
+"2027-02-20",
+"15:00",
+"Hereford FC",
+"Macclesfield FC"
+],
+[
+"Northern Premier",
+"2027-02-20",
+"15:00",
+"Avro",
+"Redcar Athletic"
+],
+[
+"Northern Premier",
+"2027-02-20",
+"15:00",
+"Curzon Ashton",
+"Warrington Rylands"
+],
+[
+"Northern Premier",
+"2027-02-20",
+"15:00",
+"Warrington Town",
+"Bamber Bridge"
+],
+[
+"Premier League",
+"2027-02-20",
+"15:00",
+"Liverpool",
+"Hull City"
+],
+[
+"Premier League",
+"2027-02-20",
+"15:00",
+"Manchester City",
+"Newcastle United"
+],
+[
+"Southern Premier Central",
+"2027-02-20",
+"15:00",
+"Leamington",
+"Banbury United"
+],
+[
+"Southern Premier Central",
+"2027-02-20",
+"15:00",
+"Redditch United",
+"Kettering Town"
+],
+[
+"Southern Premier Central",
+"2027-02-20",
+"15:00",
+"Rushall Olympic",
+"Real Bedford"
+],
+[
+"Southern Premier Central",
+"2027-02-20",
+"15:00",
+"Stourbridge",
+"Needham Market"
+],
+[
+"Southern Premier Central",
+"2027-02-20",
+"15:00",
+"Worcester City",
+"Hitchin Town"
+],
+[
+"National League",
+"2027-02-23",
+"19:45",
+"Tamworth",
+"Southend United"
+],
+[
+"National League North",
+"2027-02-23",
+"19:45",
+"Hednesford",
+"King's Lynn Town"
+],
+[
+"Cymru Premier",
+"2027-02-26",
+"19:45",
+"Airbus UK Broughton",
+"Haverfordwest"
+],
+[
+"Cymru Premier",
+"2027-02-26",
+"19:45",
+"Cardiff Met University",
+"Colwyn Bay"
+],
+[
+"Cymru Premier",
+"2027-02-26",
+"19:45",
+"Flint Town United",
+"Caernarfon"
+],
+[
+"Cymru Premier",
+"2027-02-26",
+"19:45",
+"Llandudno FC",
+"Connah's Quay"
+],
+[
+"National League",
+"2027-02-26",
+"19:45",
+"Tamworth",
+"FC Halifax Town"
+],
+[
+"Championship",
+"2027-02-26",
+"20:00",
+"Birmingham City",
+"West Bromwich Albion"
+],
+[
+"Championship",
+"2027-02-27",
+"15:00",
+"Cardiff City",
+"Blackburn Rovers"
+],
+[
+"Championship",
+"2027-02-27",
+"15:00",
+"Stoke City",
+"Bolton Wanderers"
+],
+[
+"Championship",
+"2027-02-27",
+"15:00",
+"Wolverhampton Wanderers",
+"Middlesbrough"
+],
+[
+"Championship",
+"2027-02-27",
+"15:00",
+"Wrexham",
+"Derby County"
+],
+[
+"League One",
+"2027-02-27",
+"15:00",
+"Burton Albion",
+"Milton Keynes Dons"
+],
+[
+"League Two",
+"2027-02-27",
+"15:00",
+"Cheltenham Town",
+"Exeter City"
+],
+[
+"League Two",
+"2027-02-27",
+"15:00",
+"Newport County",
+"Crewe Alexandra"
+],
+[
+"League Two",
+"2027-02-27",
+"15:00",
+"Tranmere Rovers",
+"Fleetwood Town"
+],
+[
+"National League",
+"2027-02-27",
+"15:00",
+"Altrincham",
+"Boston United"
+],
+[
+"National League North",
+"2027-02-27",
+"15:00",
+"AFC Telford United",
+"Morecambe"
+],
+[
+"National League North",
+"2027-02-27",
+"15:00",
+"Chester FC",
+"Hereford FC"
+],
+[
+"National League North",
+"2027-02-27",
+"15:00",
+"Macclesfield FC",
+"Darlington"
+],
+[
+"Northern Premier",
+"2027-02-27",
+"15:00",
+"Ashton United",
+"Leek Town"
+],
+[
+"Northern Premier",
+"2027-02-27",
+"15:00",
+"Bamber Bridge",
+"Whitby"
+],
+[
+"Northern Premier",
+"2027-02-27",
+"15:00",
+"FC United of Manchester",
+"Stockton Town"
+],
+[
+"Northern Premier",
+"2027-02-27",
+"15:00",
+"Hyde United",
+"Curzon Ashton"
+],
+[
+"Northern Premier",
+"2027-02-27",
+"15:00",
+"Warrington Rylands",
+"Cleethorpes Town"
+],
+[
+"Premier League",
+"2027-02-27",
+"15:00",
+"Aston Villa",
+"Chelsea"
+],
+[
+"Premier League",
+"2027-02-27",
+"15:00",
+"Coventry City",
+"AFC Bournemouth"
+],
+[
+"Premier League",
+"2027-02-27",
+"15:00",
+"Everton",
+"Nottingham Forest"
+],
+[
+"Premier League",
+"2027-02-27",
+"15:00",
+"Manchester United",
+"Arsenal"
+],
+[
+"Southern Premier Central",
+"2027-02-27",
+"15:00",
+"Alvechurch",
+"Leiston"
+],
+[
+"Southern Premier Central",
+"2027-02-27",
+"15:00",
+"Bromsgrove Sporting",
+"Leighton Town"
+],
+[
+"Southern Premier Central",
+"2027-02-27",
+"15:00",
+"Halesowen Town FC",
+"Stamford AFC"
+],
+[
+"Southern Premier Central",
+"2027-02-27",
+"15:00",
+"Racing Club Warwick",
+"Rushall Olympic"
+],
+[
+"Southern Premier South",
+"2027-02-27",
+"15:00",
+"Malvern Town",
+"Sholing"
+],
+[
+"Championship",
+"2027-03-02",
+"19:45",
+"Bolton Wanderers",
+"Queens Park Rangers"
+],
+[
+"Championship",
+"2027-03-02",
+"19:45",
+"Cardiff City",
+"Derby County"
+],
+[
+"Championship",
+"2027-03-03",
+"19:45",
+"Stoke City",
+"Southampton"
+],
+[
+"Championship",
+"2027-03-03",
+"19:45",
+"Wolverhampton Wanderers",
+"Preston North End"
+],
+[
+"Premier League",
+"2027-03-03",
+"20:00",
+"Liverpool",
+"Aston Villa"
+],
+[
+"Premier League",
+"2027-03-03",
+"20:00",
+"Manchester City",
+"Everton"
+],
+[
+"National League",
+"2027-03-06",
+"12:30",
+"Solihull Moors",
+"Scunthorpe United"
+],
+[
+"Championship",
+"2027-03-06",
+"15:00",
+"Birmingham City",
+"Sheffield United"
+],
+[
+"Championship",
+"2027-03-06",
+"15:00",
+"Derby County",
+"Charlton Athletic"
+],
+[
+"Championship",
+"2027-03-06",
+"15:00",
+"Preston North End",
+"Bolton Wanderers"
+],
+[
+"Championship",
+"2027-03-06",
+"15:00",
+"West Bromwich Albion",
+"Norwich City"
+],
+[
+"Championship",
+"2027-03-06",
+"15:00",
+"Wrexham",
+"Cardiff City"
+],
+[
+"League One",
+"2027-03-06",
+"15:00",
+"Stockport County",
+"Plymouth Argyle"
+],
+[
+"League One",
+"2027-03-06",
+"15:00",
+"Wigan Athletic",
+"Cambridge United"
+],
+[
+"League Two",
+"2027-03-06",
+"15:00",
+"Crewe Alexandra",
+"Crawley Town"
+],
+[
+"League Two",
+"2027-03-06",
+"15:00",
+"Port Vale",
+"Oldham Athletic"
+],
+[
+"League Two",
+"2027-03-06",
+"15:00",
+"Salford City",
+"Barnet"
+],
+[
+"League Two",
+"2027-03-06",
+"15:00",
+"Shrewsbury Town",
+"Tranmere Rovers"
+],
+[
+"League Two",
+"2027-03-06",
+"15:00",
+"Walsall",
+"Gillingham"
+],
+[
+"National League North",
+"2027-03-06",
+"15:00",
+"Hednesford",
+"AFC Telford United"
+],
+[
+"National League North",
+"2027-03-06",
+"15:00",
+"Hereford FC",
+"Worksop Town"
+],
+[
+"Northern Premier",
+"2027-03-06",
+"15:00",
+"Avro",
+"Ilkeston Town"
+],
+[
+"Northern Premier",
+"2027-03-06",
+"15:00",
+"Curzon Ashton",
+"Whitby"
+],
+[
+"Northern Premier",
+"2027-03-06",
+"15:00",
+"Hyde United",
+"Gainsborough"
+],
+[
+"Northern Premier",
+"2027-03-06",
+"15:00",
+"Warrington Town",
+"Alfreton Town"
+],
+[
+"Southern Premier Central",
+"2027-03-06",
+"15:00",
+"Alvechurch",
+"Kettering Town"
+],
+[
+"Southern Premier Central",
+"2027-03-06",
+"15:00",
+"Bromsgrove Sporting",
+"Needham Market"
+],
+[
+"Southern Premier Central",
+"2027-03-06",
+"15:00",
+"Halesowen Town FC",
+"Bury Town"
+],
+[
+"Southern Premier Central",
+"2027-03-06",
+"15:00",
+"Leamington",
+"Real Bedford"
+],
+[
+"National League",
+"2027-03-06",
+"17:30",
+"Kidderminster Harriers",
+"Southend United"
+],
+[
+"National League",
+"2027-03-09",
+"19:45",
+"Altrincham",
+"Forest Green Rovers"
+],
+[
+"National League",
+"2027-03-09",
+"19:45",
+"Tamworth",
+"Yeovil Town"
+],
+[
+"National League North",
+"2027-03-09",
+"19:45",
+"AFC Telford United",
+"Merthyr Town"
+],
+[
+"National League North",
+"2027-03-09",
+"19:45",
+"Chester FC",
+"Darlington"
+],
+[
+"National League North",
+"2027-03-09",
+"19:45",
+"Macclesfield FC",
+"Spalding United"
+],
+[
+"Southern Premier Central",
+"2027-03-09",
+"19:45",
+"Worcester City",
+"Stratford Town"
+],
+[
+"Cymru Premier",
+"2027-03-12",
+"19:45",
+"Colwyn Bay",
+"Penybont"
+],
+[
+"Cymru Premier",
+"2027-03-12",
+"19:45",
+"Flint Town United",
+"Airbus UK Broughton"
+],
+[
+"Championship",
+"2027-03-13",
+"15:00",
+"Bolton Wanderers",
+"Birmingham City"
+],
+[
+"Championship",
+"2027-03-13",
+"15:00",
+"Cardiff City",
+"Swansea City"
+],
+[
+"Championship",
+"2027-03-13",
+"15:00",
+"Stoke City",
+"West Ham United"
+],
+[
+"Championship",
+"2027-03-13",
+"15:00",
+"Wolverhampton Wanderers",
+"Lincoln City"
+],
+[
+"League One",
+"2027-03-13",
+"15:00",
+"Burton Albion",
+"Leicester City"
+],
+[
+"League Two",
+"2027-03-13",
+"15:00",
+"Cheltenham Town",
+"Swindon Town"
+],
+[
+"League Two",
+"2027-03-13",
+"15:00",
+"Newport County",
+"Bristol Rovers"
+],
+[
+"League Two",
+"2027-03-13",
+"15:00",
+"Tranmere Rovers",
+"Port Vale"
+],
+[
+"National League",
+"2027-03-13",
+"15:00",
+"Kidderminster Harriers",
+"Wealdstone"
+],
+[
+"National League",
+"2027-03-13",
+"15:00",
+"Solihull Moors",
+"Gateshead"
+],
+[
+"National League North",
+"2027-03-13",
+"15:00",
+"AFC Telford United",
+"Scarborough Athletic"
+],
+[
+"National League North",
+"2027-03-13",
+"15:00",
+"Chester FC",
+"Hebburn Town"
+],
+[
+"National League North",
+"2027-03-13",
+"15:00",
+"Macclesfield FC",
+"Merthyr Town"
+],
+[
+"Northern Premier",
+"2027-03-13",
+"15:00",
+"Ashton United",
+"Guiseley"
+],
+[
+"Northern Premier",
+"2027-03-13",
+"15:00",
+"Bamber Bridge",
+"Redcar Athletic"
+],
+[
+"Northern Premier",
+"2027-03-13",
+"15:00",
+"FC United of Manchester",
+"Cleethorpes Town"
+],
+[
+"Northern Premier",
+"2027-03-13",
+"15:00",
+"Warrington Rylands",
+"Hyde United"
+],
+[
+"Premier League",
+"2027-03-13",
+"15:00",
+"Aston Villa",
+"Hull City"
+],
+[
+"Premier League",
+"2027-03-13",
+"15:00",
+"Coventry City",
+"Manchester City"
+],
+[
+"Premier League",
+"2027-03-13",
+"15:00",
+"Liverpool",
+"Ipswich Town"
+],
+[
+"Premier League",
+"2027-03-13",
+"15:00",
+"Manchester United",
+"Everton"
+],
+[
+"Southern Premier Central",
+"2027-03-13",
+"15:00",
+"Racing Club Warwick",
+"Stamford AFC"
+],
+[
+"Southern Premier Central",
+"2027-03-13",
+"15:00",
+"Redditch United",
+"Hitchin Town"
+],
+[
+"Southern Premier Central",
+"2027-03-13",
+"15:00",
+"Rushall Olympic",
+"Leiston"
+],
+[
+"Southern Premier Central",
+"2027-03-13",
+"15:00",
+"Stourbridge",
+"Peterborough Sports"
+],
+[
+"Southern Premier Central",
+"2027-03-13",
+"15:00",
+"Worcester City",
+"Leighton Town"
+],
+[
+"Southern Premier South",
+"2027-03-13",
+"15:00",
+"Malvern Town",
+"Bracknell Town"
+],
+[
+"Championship",
+"2027-03-16",
+"19:45",
+"Derby County",
+"Middlesbrough"
+],
+[
+"Championship",
+"2027-03-16",
+"19:45",
+"Preston North End",
+"Burnley"
+],
+[
+"Championship",
+"2027-03-16",
+"19:45",
+"West Bromwich Albion",
+"Portsmouth"
+],
+[
+"Championship",
+"2027-03-16",
+"19:45",
+"Wrexham",
+"Norwich City"
+],
+[
+"Championship",
+"2027-03-17",
+"20:00",
+"Birmingham City",
+"Charlton Athletic"
+],
+[
+"Cymru Premier",
+"2027-03-19",
+"19:45",
+"Airbus UK Broughton",
+"Cambrian & Clydach"
+],
+[
+"Cymru Premier",
+"2027-03-19",
+"19:45",
+"Connah's Quay",
+"Ammanford"
+],
+[
+"Cymru Premier",
+"2027-03-19",
+"19:45",
+"Llandudno FC",
+"Trefelin BGC"
+],
+[
+"National League",
+"2027-03-20",
+"12:30",
+"Altrincham",
+"Woking"
+],
+[
+"National League",
+"2027-03-20",
+"12:30",
+"Tamworth",
+"Harrogate Town"
+],
+[
+"Championship",
+"2027-03-20",
+"15:00",
+"Birmingham City",
+"Blackburn Rovers"
+],
+[
+"Championship",
+"2027-03-20",
+"15:00",
+"Derby County",
+"Preston North End"
+],
+[
+"Championship",
+"2027-03-20",
+"15:00",
+"West Bromwich Albion",
+"Lincoln City"
+],
+[
+"Championship",
+"2027-03-20",
+"15:00",
+"Wrexham",
+"Stoke City"
+],
+[
+"League One",
+"2027-03-20",
+"15:00",
+"Stockport County",
+"Cambridge United"
+],
+[
+"League One",
+"2027-03-20",
+"15:00",
+"Wigan Athletic",
+"Blackpool"
+],
+[
+"League Two",
+"2027-03-20",
+"15:00",
+"Crewe Alexandra",
+"Gillingham"
+],
+[
+"League Two",
+"2027-03-20",
+"15:00",
+"Port Vale",
+"Barnet"
+],
+[
+"League Two",
+"2027-03-20",
+"15:00",
+"Salford City",
+"Accrington Stanley"
+],
+[
+"League Two",
+"2027-03-20",
+"15:00",
+"Shrewsbury Town",
+"Chesterfield"
+],
+[
+"League Two",
+"2027-03-20",
+"15:00",
+"Walsall",
+"York City"
+],
+[
+"National League North",
+"2027-03-20",
+"15:00",
+"Hednesford",
+"Spennymoor Town"
+],
+[
+"National League North",
+"2027-03-20",
+"15:00",
+"Hereford FC",
+"Southport"
+],
+[
+"Northern Premier",
+"2027-03-20",
+"15:00",
+"Ashton United",
+"Emley"
+],
+[
+"Northern Premier",
+"2027-03-20",
+"15:00",
+"Avro",
+"Hyde United"
+],
+[
+"Northern Premier",
+"2027-03-20",
+"15:00",
+"Bamber Bridge",
+"Leek Town"
+],
+[
+"Northern Premier",
+"2027-03-20",
+"15:00",
+"Warrington Town",
+"Whitby"
+],
+[
+"Premier League",
+"2027-03-20",
+"15:00",
+"Everton",
+"Tottenham Hotspur"
+],
+[
+"Premier League",
+"2027-03-20",
+"15:00",
+"Manchester City",
+"Manchester United"
+],
+[
+"Southern Premier Central",
+"2027-03-20",
+"15:00",
+"Alvechurch",
+"Bishop's Stortford"
+],
+[
+"Southern Premier Central",
+"2027-03-20",
+"15:00",
+"Bromsgrove Sporting",
+"Redditch United"
+],
+[
+"Southern Premier Central",
+"2027-03-20",
+"15:00",
+"Halesowen Town FC",
+"Needham Market"
+],
+[
+"Southern Premier Central",
+"2027-03-20",
+"15:00",
+"Leamington",
+"Bury Town"
+],
+[
+"League One",
+"2027-03-26",
+"15:00",
+"Burton Albion",
+"Stockport County"
+],
+[
+"League Two",
+"2027-03-26",
+"15:00",
+"Cheltenham Town",
+"Walsall"
+],
+[
+"League Two",
+"2027-03-26",
+"15:00",
+"Salford City",
+"York City"
+],
+[
+"League Two",
+"2027-03-26",
+"15:00",
+"Shrewsbury Town",
+"Accrington Stanley"
+],
+[
+"League Two",
+"2027-03-26",
+"15:00",
+"Tranmere Rovers",
+"Grimsby Town"
+],
+[
+"National League",
+"2027-03-26",
+"15:00",
+"Kidderminster Harriers",
+"Tamworth"
+],
+[
+"National League",
+"2027-03-26",
+"15:00",
+"Solihull Moors",
+"Forest Green Rovers"
+],
+[
+"National League North",
+"2027-03-26",
+"15:00",
+"Chester FC",
+"Southport"
+],
+[
+"National League North",
+"2027-03-26",
+"15:00",
+"Hereford FC",
+"Oxford City"
+],
+[
+"National League North",
+"2027-03-26",
+"15:00",
+"Macclesfield FC",
+"AFC Telford United"
+],
+[
+"Southern Premier Central",
+"2027-03-26",
+"15:00",
+"Racing Club Warwick",
+"Banbury United"
+],
+[
+"Southern Premier Central",
+"2027-03-26",
+"15:00",
+"Redditch United",
+"Stratford Town"
+],
+[
+"Southern Premier Central",
+"2027-03-26",
+"15:00",
+"Rushall Olympic",
+"Bromsgrove Sporting"
+],
+[
+"Southern Premier Central",
+"2027-03-26",
+"15:00",
+"Stourbridge",
+"Halesowen Town FC"
+],
+[
+"Southern Premier Central",
+"2027-03-26",
+"15:00",
+"Worcester City",
+"Alvechurch"
+],
+[
+"Southern Premier South",
+"2027-03-26",
+"15:00",
+"Malvern Town",
+"Taunton Town"
+],
+[
+"Cymru Premier",
+"2027-03-26",
+"19:45",
+"Cardiff Met University",
+"Llandudno FC"
+],
+[
+"Cymru Premier",
+"2027-03-26",
+"19:45",
+"Colwyn Bay",
+"Briton Ferry"
+],
+[
+"Cymru Premier",
+"2027-03-26",
+"19:45",
+"Flint Town United",
+"Penybont"
+],
+[
+"Cymru Premier",
+"2027-03-26",
+"19:45",
+"TNS",
+"Caernarfon"
+],
+[
+"Northern Premier",
+"2027-03-27",
+"15:00",
+"Curzon Ashton",
+"Warrington Town"
+],
+[
+"Northern Premier",
+"2027-03-27",
+"15:00",
+"FC United of Manchester",
+"Bamber Bridge"
+],
+[
+"Northern Premier",
+"2027-03-27",
+"15:00",
+"Hyde United",
+"Alfreton Town"
+],
+[
+"Northern Premier",
+"2027-03-27",
+"15:00",
+"Warrington Rylands",
+"Workington"
+],
+[
+"League One",
+"2027-03-29",
+"15:00",
+"Stockport County",
+"Bradford City"
+],
+[
+"League One",
+"2027-03-29",
+"15:00",
+"Wigan Athletic",
+"Luton Town"
+],
+[
+"League Two",
+"2027-03-29",
+"15:00",
+"Crewe Alexandra",
+"Fleetwood Town"
+],
+[
+"League Two",
+"2027-03-29",
+"15:00",
+"Newport County",
+"Exeter City"
+],
+[
+"League Two",
+"2027-03-29",
+"15:00",
+"Port Vale",
+"Cheltenham Town"
+],
+[
+"League Two",
+"2027-03-29",
+"15:00",
+"Walsall",
+"Bristol Rovers"
+],
+[
+"National League",
+"2027-03-29",
+"15:00",
+"Altrincham",
+"Scunthorpe United"
+],
+[
+"National League",
+"2027-03-29",
+"15:00",
+"Tamworth",
+"Solihull Moors"
+],
+[
+"National League North",
+"2027-03-29",
+"15:00",
+"AFC Telford United",
+"Chester FC"
+],
+[
+"National League North",
+"2027-03-29",
+"15:00",
+"Hednesford",
+"Worksop Town"
+],
+[
+"Northern Premier",
+"2027-03-29",
+"15:00",
+"Ashton United",
+"Hyde United"
+],
+[
+"Northern Premier",
+"2027-03-29",
+"15:00",
+"Avro",
+"Curzon Ashton"
+],
+[
+"Northern Premier",
+"2027-03-29",
+"15:00",
+"Bamber Bridge",
+"Lancaster City"
+],
+[
+"Northern Premier",
+"2027-03-29",
+"15:00",
+"Warrington Town",
+"Warrington Rylands"
+],
+[
+"Southern Premier Central",
+"2027-03-29",
+"15:00",
+"Alvechurch",
+"Redditch United"
+],
+[
+"Southern Premier Central",
+"2027-03-29",
+"15:00",
+"Bromsgrove Sporting",
+"Stourbridge"
+],
+[
+"Southern Premier Central",
+"2027-03-29",
+"15:00",
+"Halesowen Town FC",
+"Worcester City"
+],
+[
+"Southern Premier Central",
+"2027-03-29",
+"15:00",
+"Leamington",
+"Racing Club Warwick"
+],
+[
+"Championship",
+"2027-04-03",
+"15:00",
+"Bolton Wanderers",
+"Watford"
+],
+[
+"Championship",
+"2027-04-03",
+"15:00",
+"Cardiff City",
+"Bristol City"
+],
+[
+"Championship",
+"2027-04-03",
+"15:00",
+"Preston North End",
+"Swansea City"
+],
+[
+"Championship",
+"2027-04-03",
+"15:00",
+"Stoke City",
+"Burnley"
+],
+[
+"Championship",
+"2027-04-03",
+"15:00",
+"Wolverhampton Wanderers",
+"Norwich City"
+],
+[
+"League One",
+"2027-04-03",
+"15:00",
+"Burton Albion",
+"Barnsley"
+],
+[
+"League Two",
+"2027-04-03",
+"15:00",
+"Cheltenham Town",
+"Northampton Town"
+],
+[
+"League Two",
+"2027-04-03",
+"15:00",
+"Salford City",
+"Rochdale"
+],
+[
+"League Two",
+"2027-04-03",
+"15:00",
+"Shrewsbury Town",
+"Newport County"
+],
+[
+"League Two",
+"2027-04-03",
+"15:00",
+"Tranmere Rovers",
+"Crewe Alexandra"
+],
+[
+"National League",
+"2027-04-03",
+"15:00",
+"Kidderminster Harriers",
+"Solihull Moors"
+],
+[
+"National League North",
+"2027-04-03",
+"15:00",
+"Chester FC",
+"Scarborough Athletic"
+],
+[
+"National League North",
+"2027-04-03",
+"15:00",
+"Hereford FC",
+"Spalding United"
+],
+[
+"National League North",
+"2027-04-03",
+"15:00",
+"Macclesfield FC",
+"Hednesford"
+],
+[
+"Northern Premier",
+"2027-04-03",
+"15:00",
+"Curzon Ashton",
+"Workington"
+],
+[
+"Northern Premier",
+"2027-04-03",
+"15:00",
+"FC United of Manchester",
+"Ashton United"
+],
+[
+"Northern Premier",
+"2027-04-03",
+"15:00",
+"Hyde United",
+"Guiseley"
+],
+[
+"Northern Premier",
+"2027-04-03",
+"15:00",
+"Warrington Rylands",
+"Avro"
+],
+[
+"Southern Premier Central",
+"2027-04-03",
+"15:00",
+"Racing Club Warwick",
+"Alvechurch"
+],
+[
+"Southern Premier Central",
+"2027-04-03",
+"15:00",
+"Redditch United",
+"Leiston"
+],
+[
+"Southern Premier Central",
+"2027-04-03",
+"15:00",
+"Rushall Olympic",
+"Stamford AFC"
+],
+[
+"Southern Premier Central",
+"2027-04-03",
+"15:00",
+"Stourbridge",
+"Banbury United"
+],
+[
+"Southern Premier Central",
+"2027-04-03",
+"15:00",
+"Worcester City",
+"Leamington"
+],
+[
+"Southern Premier South",
+"2027-04-03",
+"15:00",
+"Malvern Town",
+"Gosport Borough"
+],
+[
+"Championship",
+"2027-04-06",
+"19:45",
+"Stoke City",
+"Cardiff City"
+],
+[
+"Championship",
+"2027-04-07",
+"19:45",
+"Preston North End",
+"Watford"
+],
+[
+"Championship",
+"2027-04-07",
+"19:45",
+"West Bromwich Albion",
+"Derby County"
+],
+[
+"Championship",
+"2027-04-07",
+"20:00",
+"Birmingham City",
+"Norwich City"
+],
+[
+"Championship",
+"2027-04-10",
+"15:00",
+"Bolton Wanderers",
+"Millwall"
+],
+[
+"Championship",
+"2027-04-10",
+"15:00",
+"Cardiff City",
+"Portsmouth"
+],
+[
+"Championship",
+"2027-04-10",
+"15:00",
+"Derby County",
+"West Ham United"
+],
+[
+"Championship",
+"2027-04-10",
+"15:00",
+"Wolverhampton Wanderers",
+"Birmingham City"
+],
+[
+"Championship",
+"2027-04-10",
+"15:00",
+"Wrexham",
+"Swansea City"
+],
+[
+"League One",
+"2027-04-10",
+"15:00",
+"Stockport County",
+"Stevenage"
+],
+[
+"League One",
+"2027-04-10",
+"15:00",
+"Wigan Athletic",
+"Doncaster Rovers"
+],
+[
+"League Two",
+"2027-04-10",
+"15:00",
+"Crewe Alexandra",
+"Cheltenham Town"
+],
+[
+"League Two",
+"2027-04-10",
+"15:00",
+"Newport County",
+"Crawley Town"
+],
+[
+"League Two",
+"2027-04-10",
+"15:00",
+"Port Vale",
+"Shrewsbury Town"
+],
+[
+"League Two",
+"2027-04-10",
+"15:00",
+"Walsall",
+"Rotherham United"
+],
+[
+"National League",
+"2027-04-10",
+"15:00",
+"Altrincham",
+"Harrogate Town"
+],
+[
+"National League",
+"2027-04-10",
+"15:00",
+"Solihull Moors",
+"Sutton United"
+],
+[
+"National League",
+"2027-04-10",
+"15:00",
+"Tamworth",
+"AFC Hornchurch"
+],
+[
+"National League North",
+"2027-04-10",
+"15:00",
+"AFC Telford United",
+"Chorley"
+],
+[
+"National League North",
+"2027-04-10",
+"15:00",
+"Hednesford",
+"Hereford FC"
+],
+[
+"Northern Premier",
+"2027-04-10",
+"15:00",
+"Avro",
+"Cleethorpes Town"
+],
+[
+"Northern Premier",
+"2027-04-10",
+"15:00",
+"Bamber Bridge",
+"Gainsborough"
+],
+[
+"Northern Premier",
+"2027-04-10",
+"15:00",
+"Hyde United",
+"Ilkeston Town"
+],
+[
+"Northern Premier",
+"2027-04-10",
+"15:00",
+"Warrington Rylands",
+"Ashton United"
+],
+[
+"Northern Premier",
+"2027-04-10",
+"15:00",
+"Warrington Town",
+"Quorn"
+],
+[
+"Premier League",
+"2027-04-10",
+"15:00",
+"Aston Villa",
+"Brighton & Hove Albion"
+],
+[
+"Premier League",
+"2027-04-10",
+"15:00",
+"Coventry City",
+"Arsenal"
+],
+[
+"Premier League",
+"2027-04-10",
+"15:00",
+"Liverpool",
+"Newcastle United"
+],
+[
+"Premier League",
+"2027-04-10",
+"15:00",
+"Manchester United",
+"Hull City"
+],
+[
+"Southern Premier Central",
+"2027-04-10",
+"15:00",
+"Alvechurch",
+"Leamington"
+],
+[
+"Southern Premier Central",
+"2027-04-10",
+"15:00",
+"Halesowen Town FC",
+"Banbury United"
+],
+[
+"Southern Premier Central",
+"2027-04-10",
+"15:00",
+"Rushall Olympic",
+"Stourbridge"
+],
+[
+"League One",
+"2027-04-13",
+"19:45",
+"Burton Albion",
+"Plymouth Argyle"
+],
+[
+"League One",
+"2027-04-13",
+"19:45",
+"Wigan Athletic",
+"Leicester City"
+],
+[
+"League Two",
+"2027-04-13",
+"19:45",
+"Crewe Alexandra",
+"Swindon Town"
+],
+[
+"League Two",
+"2027-04-13",
+"19:45",
+"Salford City",
+"Cheltenham Town"
+],
+[
+"League Two",
+"2027-04-13",
+"19:45",
+"Walsall",
+"Fleetwood Town"
+],
+[
+"Championship",
+"2027-04-17",
+"15:00",
+"Birmingham City",
+"Wrexham"
+],
+[
+"Championship",
+"2027-04-17",
+"15:00",
+"Preston North End",
+"Charlton Athletic"
+],
+[
+"Championship",
+"2027-04-17",
+"15:00",
+"Stoke City",
+"Wolverhampton Wanderers"
+],
+[
+"Championship",
+"2027-04-17",
+"15:00",
+"West Bromwich Albion",
+"Middlesbrough"
+],
+[
+"League One",
+"2027-04-17",
+"15:00",
+"Stockport County",
+"Sheffield Wednesday"
+],
+[
+"League Two",
+"2027-04-17",
+"15:00",
+"Cheltenham Town",
+"Colchester United"
+],
+[
+"League Two",
+"2027-04-17",
+"15:00",
+"Newport County",
+"Accrington Stanley"
+],
+[
+"League Two",
+"2027-04-17",
+"15:00",
+"Port Vale",
+"Walsall"
+],
+[
+"League Two",
+"2027-04-17",
+"15:00",
+"Shrewsbury Town",
+"Crewe Alexandra"
+],
+[
+"League Two",
+"2027-04-17",
+"15:00",
+"Tranmere Rovers",
+"Exeter City"
+],
+[
+"National League",
+"2027-04-17",
+"15:00",
+"Altrincham",
+"Tamworth"
+],
+[
+"National League North",
+"2027-04-17",
+"15:00",
+"AFC Telford United",
+"Spennymoor Town"
+],
+[
+"Northern Premier",
+"2027-04-17",
+"15:00",
+"Ashton United",
+"Workington"
+],
+[
+"Northern Premier",
+"2027-04-17",
+"15:00",
+"Curzon Ashton",
+"Stockton Town"
+],
+[
+"Northern Premier",
+"2027-04-17",
+"15:00",
+"FC United of Manchester",
+"Guiseley"
+],
+[
+"Northern Premier",
+"2027-04-17",
+"15:00",
+"Warrington Town",
+"Avro"
+],
+[
+"Premier League",
+"2027-04-17",
+"15:00",
+"Everton",
+"AFC Bournemouth"
+],
+[
+"Premier League",
+"2027-04-17",
+"15:00",
+"Manchester City",
+"Crystal Palace"
+],
+[
+"Southern Premier Central",
+"2027-04-17",
+"15:00",
+"Bromsgrove Sporting",
+"Halesowen Town FC"
+],
+[
+"Southern Premier Central",
+"2027-04-17",
+"15:00",
+"Leamington",
+"Leighton Town"
+],
+[
+"Southern Premier Central",
+"2027-04-17",
+"15:00",
+"Racing Club Warwick",
+"Needham Market"
+],
+[
+"Southern Premier Central",
+"2027-04-17",
+"15:00",
+"Redditch United",
+"Rushall Olympic"
+],
+[
+"Southern Premier Central",
+"2027-04-17",
+"15:00",
+"Stourbridge",
+"Stratford Town"
+],
+[
+"Southern Premier Central",
+"2027-04-17",
+"15:00",
+"Worcester City",
+"Peterborough Sports"
+],
+[
+"Southern Premier South",
+"2027-04-17",
+"15:00",
+"Malvern Town",
+"Berkhamsted"
+],
+[
+"Championship",
+"2027-04-20",
+"19:45",
+"Bolton Wanderers",
+"Sheffield United"
+],
+[
+"Championship",
+"2027-04-20",
+"19:45",
+"Derby County",
+"Portsmouth"
+],
+[
+"Championship",
+"2027-04-20",
+"19:45",
+"Wolverhampton Wanderers",
+"West Ham United"
+],
+[
+"Championship",
+"2027-04-20",
+"19:45",
+"Wrexham",
+"Millwall"
+],
+[
+"Championship",
+"2027-04-21",
+"19:45",
+"Cardiff City",
+"Queens Park Rangers"
+],
+[
+"National League",
+"2027-04-24",
+"12:30",
+"Kidderminster Harriers",
+"Boston United"
+],
+[
+"National League",
+"2027-04-24",
+"12:30",
+"Solihull Moors",
+"AFC Hornchurch"
+],
+[
+"National League",
+"2027-04-24",
+"12:30",
+"Tamworth",
+"Forest Green Rovers"
+],
+[
+"Championship",
+"2027-04-24",
+"15:00",
+"Bolton Wanderers",
+"Swansea City"
+],
+[
+"Championship",
+"2027-04-24",
+"15:00",
+"Cardiff City",
+"West Bromwich Albion"
+],
+[
+"Championship",
+"2027-04-24",
+"15:00",
+"Stoke City",
+"Lincoln City"
+],
+[
+"Championship",
+"2027-04-24",
+"15:00",
+"Wolverhampton Wanderers",
+"Queens Park Rangers"
+],
+[
+"League One",
+"2027-04-24",
+"15:00",
+"Burton Albion",
+"Doncaster Rovers"
+],
+[
+"League One",
+"2027-04-24",
+"15:00",
+"Wigan Athletic",
+"Stevenage"
+],
+[
+"League Two",
+"2027-04-24",
+"15:00",
+"Crewe Alexandra",
+"Rotherham United"
+],
+[
+"League Two",
+"2027-04-24",
+"15:00",
+"Salford City",
+"Oldham Athletic"
+],
+[
+"League Two",
+"2027-04-24",
+"15:00",
+"Walsall",
+"Tranmere Rovers"
+],
+[
+"Premier League",
+"2027-04-24",
+"15:00",
+"Aston Villa",
+"Coventry City"
+],
+[
+"Premier League",
+"2027-04-24",
+"15:00",
+"Everton",
+"Brighton & Hove Albion"
+],
+[
+"Premier League",
+"2027-04-24",
+"15:00",
+"Manchester United",
+"Crystal Palace"
+],
+[
+"National League North",
+"2027-04-24",
+"17:30",
+"Chester FC",
+"Radcliffe"
+],
+[
+"National League North",
+"2027-04-24",
+"17:30",
+"Hednesford",
+"Marine"
+],
+[
+"National League North",
+"2027-04-24",
+"17:30",
+"Hereford FC",
+"Scarborough Athletic"
+],
+[
+"National League North",
+"2027-04-24",
+"17:30",
+"Macclesfield FC",
+"King's Lynn Town"
+],
+[
+"League One",
+"2027-04-27",
+"19:45",
+"Stockport County",
+"Oxford United"
+],
+[
+"League Two",
+"2027-04-27",
+"19:45",
+"Cheltenham Town",
+"Accrington Stanley"
+],
+[
+"League Two",
+"2027-04-27",
+"19:45",
+"Newport County",
+"Gillingham"
+],
+[
+"League Two",
+"2027-04-27",
+"19:45",
+"Port Vale",
+"Colchester United"
+],
+[
+"League Two",
+"2027-04-27",
+"19:45",
+"Shrewsbury Town",
+"Grimsby Town"
+],
+[
+"League Two",
+"2027-04-27",
+"19:45",
+"Tranmere Rovers",
+"Chesterfield"
+],
+[
+"Championship",
+"2027-05-01",
+"12:30",
+"Birmingham City",
+"Burnley"
+],
+[
+"Championship",
+"2027-05-01",
+"12:30",
+"Derby County",
+"Wolverhampton Wanderers"
+],
+[
+"Championship",
+"2027-05-01",
+"12:30",
+"Preston North End",
+"Cardiff City"
+],
+[
+"Championship",
+"2027-05-01",
+"12:30",
+"West Bromwich Albion",
+"Bolton Wanderers"
+],
+[
+"Championship",
+"2027-05-01",
+"12:30",
+"Wrexham",
+"Bristol City"
+],
+[
+"League One",
+"2027-05-01",
+"15:00",
+"Burton Albion",
+"Bromley"
+],
+[
+"League Two",
+"2027-05-01",
+"15:00",
+"Cheltenham Town",
+"Shrewsbury Town"
+],
+[
+"League Two",
+"2027-05-01",
+"15:00",
+"Newport County",
+"Port Vale"
+],
+[
+"League Two",
+"2027-05-01",
+"15:00",
+"Tranmere Rovers",
+"Bristol Rovers"
+],
+[
+"Premier League",
+"2027-05-01",
+"15:00",
+"Coventry City",
+"Manchester United"
+],
+[
+"Premier League",
+"2027-05-01",
+"15:00",
+"Liverpool",
+"Chelsea"
+],
+[
+"Premier League",
+"2027-05-01",
+"15:00",
+"Manchester City",
+"Brentford"
+],
+[
+"League One",
+"2027-05-08",
+"12:30",
+"Stockport County",
+"Mansfield Town"
+],
+[
+"League One",
+"2027-05-08",
+"12:30",
+"Wigan Athletic",
+"Burton Albion"
+],
+[
+"League Two",
+"2027-05-08",
+"15:00",
+"Crewe Alexandra",
+"Accrington Stanley"
+],
+[
+"League Two",
+"2027-05-08",
+"15:00",
+"Port Vale",
+"Crawley Town"
+],
+[
+"League Two",
+"2027-05-08",
+"15:00",
+"Salford City",
+"Tranmere Rovers"
+],
+[
+"League Two",
+"2027-05-08",
+"15:00",
+"Shrewsbury Town",
+"York City"
+],
+[
+"League Two",
+"2027-05-08",
+"15:00",
+"Walsall",
+"Newport County"
+],
+[
+"Premier League",
+"2027-05-08",
+"15:00",
+"Everton",
+"Hull City"
+],
+[
+"Premier League",
+"2027-05-08",
+"15:00",
+"Manchester City",
+"Liverpool"
+],
+[
+"Premier League",
+"2027-05-15",
+"15:00",
+"Aston Villa",
+"Newcastle United"
+],
+[
+"Premier League",
+"2027-05-15",
+"15:00",
+"Coventry City",
+"Tottenham Hotspur"
+],
+[
+"Premier League",
+"2027-05-15",
+"15:00",
+"Liverpool",
+"Brentford"
+],
+[
+"Premier League",
+"2027-05-15",
+"15:00",
+"Manchester United",
+"Leeds United"
+],
+[
+"Premier League",
+"2027-05-23",
+"15:00",
+"Everton",
+"Arsenal"
+],
+[
+"Premier League",
+"2027-05-23",
+"15:00",
+"Manchester City",
+"Aston Villa"
+],
+[
+"Premier League",
+"2027-05-30",
+"16:00",
+"Aston Villa",
+"Tottenham Hotspur"
+],
+[
+"Premier League",
+"2027-05-30",
+"16:00",
+"Coventry City",
+"Nottingham Forest"
+],
+[
+"Premier League",
+"2027-05-30",
+"16:00",
+"Liverpool",
+"AFC Bournemouth"
+],
+[
+"Premier League",
+"2027-05-30",
+"16:00",
+"Manchester United",
+"Fulham"
+]
+]
+}
