@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "fixtures": [
 [
 "Championship",
@@ -1521,20 +1521,6 @@
 "Ashton United"
 ],
 [
-"Premier League",
-"2027-02-06",
-"15:00",
-"Everton",
-"Newcastle United"
-],
-[
-"Premier League",
-"2027-02-06",
-"15:00",
-"Manchester United",
-"Chelsea"
-],
-[
 "Southern Premier Central",
 "2027-02-06",
 "15:00",
@@ -1561,6 +1547,27 @@
 "15:00",
 "Worcester City",
 "Anstey Nomads"
+],
+[
+"Premier League",
+"2027-02-06",
+"17:30",
+"Manchester United",
+"Chelsea"
+],
+[
+"Premier League",
+"2027-02-07",
+"14:00",
+"Everton",
+"Newcastle United"
+],
+[
+"Premier League",
+"2027-02-09",
+"19:30",
+"Aston Villa",
+"AFC Bournemouth"
 ],
 [
 "League One",
@@ -1606,31 +1613,24 @@
 ],
 [
 "Premier League",
-"2027-02-10",
-"20:00",
-"Aston Villa",
-"AFC Bournemouth"
+"2027-02-09",
+"20:15",
+"Manchester United",
+"Brighton & Hove Albion"
 ],
 [
 "Premier League",
 "2027-02-10",
-"20:00",
+"19:30",
 "Coventry City",
 "Liverpool"
 ],
 [
 "Premier League",
 "2027-02-10",
-"20:00",
+"19:30",
 "Everton",
 "Leeds United"
-],
-[
-"Premier League",
-"2027-02-10",
-"20:00",
-"Manchester United",
-"Brighton & Hove Albion"
 ],
 [
 "Cymru Premier",
@@ -2053,20 +2053,6 @@
 "Bamber Bridge"
 ],
 [
-"Premier League",
-"2027-02-20",
-"15:00",
-"Liverpool",
-"Hull City"
-],
-[
-"Premier League",
-"2027-02-20",
-"15:00",
-"Manchester City",
-"Newcastle United"
-],
-[
 "Southern Premier Central",
 "2027-02-20",
 "15:00",
@@ -2100,6 +2086,20 @@
 "15:00",
 "Worcester City",
 "Hitchin Town"
+],
+[
+"Premier League",
+"2027-02-20",
+"17:30",
+"Manchester City",
+"Newcastle United"
+],
+[
+"Premier League",
+"2027-02-21",
+"14:00",
+"Liverpool",
+"Hull City"
 ],
 [
 "National League",
@@ -2280,13 +2280,6 @@
 "Premier League",
 "2027-02-27",
 "15:00",
-"Aston Villa",
-"Chelsea"
-],
-[
-"Premier League",
-"2027-02-27",
-"15:00",
 "Coventry City",
 "AFC Bournemouth"
 ],
@@ -2296,13 +2289,6 @@
 "15:00",
 "Everton",
 "Nottingham Forest"
-],
-[
-"Premier League",
-"2027-02-27",
-"15:00",
-"Manchester United",
-"Arsenal"
 ],
 [
 "Southern Premier Central",
@@ -2338,6 +2324,20 @@
 "15:00",
 "Malvern Town",
 "Sholing"
+],
+[
+"Premier League",
+"2027-02-28",
+"14:00",
+"Aston Villa",
+"Chelsea"
+],
+[
+"Premier League",
+"2027-02-28",
+"16:30",
+"Manchester United",
+"Arsenal"
 ],
 [
 "Championship",
