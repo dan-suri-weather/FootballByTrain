@@ -1,27 +1,6 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "fixtures": [
-[
-"Cymru Premier",
-"2026-12-31",
-"12:30",
-"Airbus UK Broughton",
-"Connah's Quay"
-],
-[
-"Cymru Premier",
-"2026-12-31",
-"12:30",
-"Cardiff Met University",
-"Barry Town"
-],
-[
-"Cymru Premier",
-"2026-12-31",
-"12:30",
-"TNS",
-"Holywell Town"
-],
 [
 "Cymru Premier",
 "2027-01-01",
@@ -236,13 +215,6 @@
 "League Two",
 "2027-01-09",
 "15:00",
-"Salford City",
-"Crewe Alexandra"
-],
-[
-"League Two",
-"2027-01-09",
-"15:00",
 "Tranmere Rovers",
 "Swindon Town"
 ],
@@ -336,13 +308,6 @@
 "15:00",
 "Stourbridge",
 "Worcester City"
-],
-[
-"League One",
-"2027-01-09",
-"20:00",
-"Burton Albion",
-"Blackpool"
 ],
 [
 "National League",
@@ -1038,6 +1003,13 @@
 "Hebburn Town"
 ],
 [
+"League One",
+"2027-02-02",
+"20:00",
+"Burton Albion",
+"Blackpool"
+],
+[
 "Cymru Premier",
 "2027-02-05",
 "19:45",
@@ -1526,6 +1498,13 @@
 "19:45",
 "West Bromwich Albion",
 "Wrexham"
+],
+[
+"League Two",
+"2027-02-16",
+"19:45",
+"Salford City",
+"Crewe Alexandra"
 ],
 [
 "National League",
